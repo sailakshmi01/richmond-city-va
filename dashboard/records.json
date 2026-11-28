@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated": "2026-11-27T17:05:56.237286Z",
+    "generated": "2026-11-28T15:55:05.749253Z",
     "lookback_days": 30,
     "total_records": 223,
     "by_jurisdiction": {
@@ -33,7 +33,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000487001",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590860Z",
+      "scraped_at": "2026-11-28T15:53:54.285511Z",
       "score": 97
     },
     {
@@ -54,7 +54,7 @@
       "doc_number": "DF",
       "parcel_id": "N0000892022",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590864Z",
+      "scraped_at": "2026-11-28T15:53:54.285516Z",
       "score": 97
     },
     {
@@ -75,7 +75,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000388064",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590837Z",
+      "scraped_at": "2026-11-28T15:53:54.285481Z",
       "score": 97
     },
     {
@@ -96,7 +96,7 @@
       "doc_number": "DF",
       "parcel_id": "W0000904019",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590826Z",
+      "scraped_at": "2026-11-28T15:53:54.285468Z",
       "score": 97
     },
     {
@@ -117,7 +117,7 @@
       "doc_number": "DF",
       "parcel_id": "C0090350014",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590808Z",
+      "scraped_at": "2026-11-28T15:53:54.285444Z",
       "score": 97
     },
     {
@@ -138,7 +138,7 @@
       "doc_number": "BS",
       "parcel_id": "S0060392017",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590785Z",
+      "scraped_at": "2026-11-28T15:53:54.285413Z",
       "score": 97
     },
     {
@@ -159,7 +159,7 @@
       "doc_number": "BS",
       "parcel_id": "S0002915001",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590766Z",
+      "scraped_at": "2026-11-28T15:53:54.285389Z",
       "score": 97
     },
     {
@@ -180,7 +180,7 @@
       "doc_number": "BS",
       "parcel_id": "S0002792010",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590770Z",
+      "scraped_at": "2026-11-28T15:53:54.285395Z",
       "score": 97
     },
     {
@@ -201,7 +201,7 @@
       "doc_number": "BS",
       "parcel_id": "S0001226006",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590758Z",
+      "scraped_at": "2026-11-28T15:53:54.285378Z",
       "score": 97
     },
     {
@@ -222,7 +222,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000549012",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590745Z",
+      "scraped_at": "2026-11-28T15:53:54.285360Z",
       "score": 97
     },
     {
@@ -243,7 +243,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080294012",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590732Z",
+      "scraped_at": "2026-11-28T15:53:54.285343Z",
       "score": 97
     },
     {
@@ -264,7 +264,7 @@
       "doc_number": "DF",
       "parcel_id": "E0110144017",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590724Z",
+      "scraped_at": "2026-11-28T15:53:54.285332Z",
       "score": 97
     },
     {
@@ -285,7 +285,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000346024",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590590Z",
+      "scraped_at": "2026-11-28T15:53:54.285155Z",
       "score": 97
     },
     {
@@ -306,7 +306,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050686054",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590570Z",
+      "scraped_at": "2026-11-28T15:53:54.285128Z",
       "score": 97
     },
     {
@@ -327,7 +327,7 @@
       "doc_number": "BS",
       "parcel_id": "S0071677018",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590562Z",
+      "scraped_at": "2026-11-28T15:53:54.285115Z",
       "score": 97
     },
     {
@@ -348,7 +348,7 @@
       "doc_number": "BS",
       "parcel_id": "N0180531014",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590549Z",
+      "scraped_at": "2026-11-28T15:53:54.285096Z",
       "score": 97
     },
     {
@@ -369,7 +369,7 @@
       "doc_number": "BS",
       "parcel_id": "N0170549020",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590533Z",
+      "scraped_at": "2026-11-28T15:53:54.285076Z",
       "score": 97
     },
     {
@@ -390,7 +390,7 @@
       "doc_number": "BS",
       "parcel_id": "S0080487019",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590522Z",
+      "scraped_at": "2026-11-28T15:53:54.285058Z",
       "score": 97
     },
     {
@@ -411,7 +411,7 @@
       "doc_number": "DF",
       "parcel_id": "S0071229025",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590879Z",
+      "scraped_at": "2026-11-28T15:53:54.285537Z",
       "score": 93
     },
     {
@@ -432,7 +432,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050482034",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590868Z",
+      "scraped_at": "2026-11-28T15:53:54.285522Z",
       "score": 93
     },
     {
@@ -453,7 +453,7 @@
       "doc_number": "BS",
       "parcel_id": "N0002181006",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590856Z",
+      "scraped_at": "2026-11-28T15:53:54.285506Z",
       "score": 93
     },
     {
@@ -474,7 +474,7 @@
       "doc_number": "BS",
       "parcel_id": "S0090459003",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590852Z",
+      "scraped_at": "2026-11-28T15:53:54.285500Z",
       "score": 93
     },
     {
@@ -495,7 +495,7 @@
       "doc_number": "BS",
       "parcel_id": "S0080844042",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590795Z",
+      "scraped_at": "2026-11-28T15:53:54.285427Z",
       "score": 93
     },
     {
@@ -516,7 +516,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050685074",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590754Z",
+      "scraped_at": "2026-11-28T15:53:54.285372Z",
       "score": 93
     },
     {
@@ -537,7 +537,7 @@
       "doc_number": "WD",
       "parcel_id": "N0000572036",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590685Z",
+      "scraped_at": "2026-11-28T15:53:54.285267Z",
       "score": 93
     },
     {
@@ -558,7 +558,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000387032",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590612Z",
+      "scraped_at": "2026-11-28T15:53:54.285185Z",
       "score": 93
     },
     {
@@ -579,7 +579,7 @@
       "doc_number": "BS",
       "parcel_id": "S0002921011",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590595Z",
+      "scraped_at": "2026-11-28T15:53:54.285161Z",
       "score": 93
     },
     {
@@ -600,7 +600,7 @@
       "doc_number": "BS",
       "parcel_id": "C0040250020",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590576Z",
+      "scraped_at": "2026-11-28T15:53:54.285138Z",
       "score": 93
     },
     {
@@ -621,7 +621,7 @@
       "doc_number": "DF",
       "parcel_id": "C0050225052",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590506Z",
+      "scraped_at": "2026-11-28T15:53:54.285036Z",
       "score": 93
     },
     {
@@ -642,7 +642,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000234042",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590430Z",
+      "scraped_at": "2026-11-28T15:53:54.284932Z",
       "score": 93
     },
     {
@@ -663,7 +663,7 @@
       "doc_number": "BS",
       "parcel_id": "S0002794013",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590425Z",
+      "scraped_at": "2026-11-28T15:53:54.284924Z",
       "score": 93
     },
     {
@@ -684,7 +684,7 @@
       "doc_number": "BS",
       "parcel_id": "S0090224010",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590416Z",
+      "scraped_at": "2026-11-28T15:53:54.284912Z",
       "score": 93
     },
     {
@@ -705,7 +705,7 @@
       "doc_number": "BS",
       "parcel_id": "N0001153013",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590842Z",
+      "scraped_at": "2026-11-28T15:53:54.285487Z",
       "score": 89
     },
     {
@@ -726,7 +726,7 @@
       "doc_number": "DF",
       "parcel_id": "W0000147037",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590833Z",
+      "scraped_at": "2026-11-28T15:53:54.285476Z",
       "score": 89
     },
     {
@@ -747,7 +747,7 @@
       "doc_number": "WD",
       "parcel_id": "W0001076033",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590812Z",
+      "scraped_at": "2026-11-28T15:53:54.285449Z",
       "score": 89
     },
     {
@@ -768,7 +768,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000619082",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590774Z",
+      "scraped_at": "2026-11-28T15:53:54.285400Z",
       "score": 89
     },
     {
@@ -789,7 +789,7 @@
       "doc_number": "BS",
       "parcel_id": "N0001164026",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590762Z",
+      "scraped_at": "2026-11-28T15:53:54.285384Z",
       "score": 89
     },
     {
@@ -810,7 +810,7 @@
       "doc_number": "BS",
       "parcel_id": "W0190167019",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590720Z",
+      "scraped_at": "2026-11-28T15:53:54.285327Z",
       "score": 89
     },
     {
@@ -831,7 +831,7 @@
       "doc_number": "BS",
       "parcel_id": "S0002454004",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590712Z",
+      "scraped_at": "2026-11-28T15:53:54.285300Z",
       "score": 89
     },
     {
@@ -852,7 +852,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050963020",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590698Z",
+      "scraped_at": "2026-11-28T15:53:54.285282Z",
       "score": 89
     },
     {
@@ -873,7 +873,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000985006",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590677Z",
+      "scraped_at": "2026-11-28T15:53:54.285256Z",
       "score": 89
     },
     {
@@ -894,7 +894,7 @@
       "doc_number": "BS",
       "parcel_id": "S0071227020",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590661Z",
+      "scraped_at": "2026-11-28T15:53:54.285235Z",
       "score": 89
     },
     {
@@ -915,7 +915,7 @@
       "doc_number": "DF",
       "parcel_id": "C0090320032",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590636Z",
+      "scraped_at": "2026-11-28T15:53:54.285202Z",
       "score": 89
     },
     {
@@ -936,7 +936,7 @@
       "doc_number": "BS",
       "parcel_id": "C0040291020",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590607Z",
+      "scraped_at": "2026-11-28T15:53:54.285179Z",
       "score": 89
     },
     {
@@ -957,7 +957,7 @@
       "doc_number": "BS",
       "parcel_id": "S0071229032",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590599Z",
+      "scraped_at": "2026-11-28T15:53:54.285167Z",
       "score": 89
     },
     {
@@ -978,7 +978,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000457008",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590558Z",
+      "scraped_at": "2026-11-28T15:53:54.285109Z",
       "score": 89
     },
     {
@@ -999,7 +999,7 @@
       "doc_number": "BS",
       "parcel_id": "E0120334004",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590544Z",
+      "scraped_at": "2026-11-28T15:53:54.285090Z",
       "score": 89
     },
     {
@@ -1020,7 +1020,7 @@
       "doc_number": "DF",
       "parcel_id": "S0000151003",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590553Z",
+      "scraped_at": "2026-11-28T15:53:54.285103Z",
       "score": 89
     },
     {
@@ -1041,7 +1041,7 @@
       "doc_number": "DF",
       "parcel_id": "C0080309012",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590518Z",
+      "scraped_at": "2026-11-28T15:53:54.285052Z",
       "score": 89
     },
     {
@@ -1062,7 +1062,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050095018",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590479Z",
+      "scraped_at": "2026-11-28T15:53:54.284999Z",
       "score": 89
     },
     {
@@ -1083,7 +1083,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060469020",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590440Z",
+      "scraped_at": "2026-11-28T15:53:54.284947Z",
       "score": 89
     },
     {
@@ -1104,7 +1104,7 @@
       "doc_number": "WD",
       "parcel_id": "E0120230012",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590884Z",
+      "scraped_at": "2026-11-28T15:53:54.285543Z",
       "score": 85
     },
     {
@@ -1125,7 +1125,7 @@
       "doc_number": "BS",
       "parcel_id": "E0000095003",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590873Z",
+      "scraped_at": "2026-11-28T15:53:54.285527Z",
       "score": 85
     },
     {
@@ -1146,7 +1146,7 @@
       "doc_number": "WD",
       "parcel_id": "N0001270019",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590848Z",
+      "scraped_at": "2026-11-28T15:53:54.285495Z",
       "score": 85
     },
     {
@@ -1167,7 +1167,7 @@
       "doc_number": "BS",
       "parcel_id": "N0001150003",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590822Z",
+      "scraped_at": "2026-11-28T15:53:54.285463Z",
       "score": 85
     },
     {
@@ -1188,7 +1188,7 @@
       "doc_number": "BS",
       "parcel_id": "N0180532016",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590816Z",
+      "scraped_at": "2026-11-28T15:53:54.285455Z",
       "score": 85
     },
     {
@@ -1209,7 +1209,7 @@
       "doc_number": "DF",
       "parcel_id": "C0011004006",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590804Z",
+      "scraped_at": "2026-11-28T15:53:54.285438Z",
       "score": 85
     },
     {
@@ -1230,7 +1230,7 @@
       "doc_number": "BS",
       "parcel_id": "S0080706034",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590799Z",
+      "scraped_at": "2026-11-28T15:53:54.285432Z",
       "score": 85
     },
     {
@@ -1251,7 +1251,7 @@
       "doc_number": "DF",
       "parcel_id": "C0080714017",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590789Z",
+      "scraped_at": "2026-11-28T15:53:54.285419Z",
       "score": 85
     },
     {
@@ -1272,7 +1272,7 @@
       "doc_number": "BS",
       "parcel_id": "W0190272012",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590778Z",
+      "scraped_at": "2026-11-28T15:53:54.285406Z",
       "score": 85
     },
     {
@@ -1293,7 +1293,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050776003",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590750Z",
+      "scraped_at": "2026-11-28T15:53:54.285367Z",
       "score": 85
     },
     {
@@ -1314,7 +1314,7 @@
       "doc_number": "DF",
       "parcel_id": "E0120282004",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590739Z",
+      "scraped_at": "2026-11-28T15:53:54.285352Z",
       "score": 85
     },
     {
@@ -1335,7 +1335,7 @@
       "doc_number": "WD",
       "parcel_id": "N0001270019",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590728Z",
+      "scraped_at": "2026-11-28T15:53:54.285338Z",
       "score": 85
     },
     {
@@ -1356,7 +1356,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070257007",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590716Z",
+      "scraped_at": "2026-11-28T15:53:54.285321Z",
       "score": 85
     },
     {
@@ -1377,7 +1377,7 @@
       "doc_number": "BS",
       "parcel_id": "S0071631011",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590702Z",
+      "scraped_at": "2026-11-28T15:53:54.285288Z",
       "score": 85
     },
     {
@@ -1398,7 +1398,7 @@
       "doc_number": "DF",
       "parcel_id": "S0000190015",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590708Z",
+      "scraped_at": "2026-11-28T15:53:54.285295Z",
       "score": 85
     },
     {
@@ -1419,7 +1419,7 @@
       "doc_number": "BS",
       "parcel_id": "S0071631007",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590681Z",
+      "scraped_at": "2026-11-28T15:53:54.285261Z",
       "score": 85
     },
     {
@@ -1440,7 +1440,7 @@
       "doc_number": "WD",
       "parcel_id": "N0000572034",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590694Z",
+      "scraped_at": "2026-11-28T15:53:54.285276Z",
       "score": 85
     },
     {
@@ -1461,7 +1461,7 @@
       "doc_number": "DF",
       "parcel_id": "W0000167002",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590673Z",
+      "scraped_at": "2026-11-28T15:53:54.285250Z",
       "score": 85
     },
     {
@@ -1482,7 +1482,7 @@
       "doc_number": "BS",
       "parcel_id": "W0190200005",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590669Z",
+      "scraped_at": "2026-11-28T15:53:54.285245Z",
       "score": 85
     },
     {
@@ -1503,7 +1503,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000244003",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590665Z",
+      "scraped_at": "2026-11-28T15:53:54.285240Z",
       "score": 85
     },
     {
@@ -1524,7 +1524,7 @@
       "doc_number": "BS",
       "parcel_id": "S0080706015",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590657Z",
+      "scraped_at": "2026-11-28T15:53:54.285229Z",
       "score": 85
     },
     {
@@ -1545,7 +1545,7 @@
       "doc_number": "DF",
       "parcel_id": "S0071282009",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590653Z",
+      "scraped_at": "2026-11-28T15:53:54.285224Z",
       "score": 85
     },
     {
@@ -1566,7 +1566,7 @@
       "doc_number": "DF",
       "parcel_id": "C0080427054",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590640Z",
+      "scraped_at": "2026-11-28T15:53:54.285208Z",
       "score": 85
     },
     {
@@ -1587,7 +1587,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000102005",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590649Z",
+      "scraped_at": "2026-11-28T15:53:54.285218Z",
       "score": 85
     },
     {
@@ -1608,7 +1608,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000946022",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590620Z",
+      "scraped_at": "2026-11-28T15:53:54.285196Z",
       "score": 85
     },
     {
@@ -1629,7 +1629,7 @@
       "doc_number": "WD",
       "parcel_id": "E0120291017",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590616Z",
+      "scraped_at": "2026-11-28T15:53:54.285191Z",
       "score": 85
     },
     {
@@ -1650,7 +1650,7 @@
       "doc_number": "BS",
       "parcel_id": "S0071133001",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590603Z",
+      "scraped_at": "2026-11-28T15:53:54.285173Z",
       "score": 85
     },
     {
@@ -1671,7 +1671,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050227015",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590581Z",
+      "scraped_at": "2026-11-28T15:53:54.285144Z",
       "score": 85
     },
     {
@@ -1692,7 +1692,7 @@
       "doc_number": "BS",
       "parcel_id": "S0060442011",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590566Z",
+      "scraped_at": "2026-11-28T15:53:54.285121Z",
       "score": 85
     },
     {
@@ -1713,7 +1713,7 @@
       "doc_number": "DF",
       "parcel_id": "C0080877018",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590540Z",
+      "scraped_at": "2026-11-28T15:53:54.285084Z",
       "score": 85
     },
     {
@@ -1734,7 +1734,7 @@
       "doc_number": "BS",
       "parcel_id": "N0001260021",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590526Z",
+      "scraped_at": "2026-11-28T15:53:54.285065Z",
       "score": 85
     },
     {
@@ -1755,7 +1755,7 @@
       "doc_number": "WD",
       "parcel_id": "S0071534004",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590511Z",
+      "scraped_at": "2026-11-28T15:53:54.285043Z",
       "score": 85
     },
     {
@@ -1776,7 +1776,7 @@
       "doc_number": "WD",
       "parcel_id": "S0071227013",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590502Z",
+      "scraped_at": "2026-11-28T15:53:54.285030Z",
       "score": 85
     },
     {
@@ -1797,7 +1797,7 @@
       "doc_number": "DF",
       "parcel_id": "S0071677013",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590493Z",
+      "scraped_at": "2026-11-28T15:53:54.285017Z",
       "score": 85
     },
     {
@@ -1818,7 +1818,7 @@
       "doc_number": "BS",
       "parcel_id": "S0071230013",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590497Z",
+      "scraped_at": "2026-11-28T15:53:54.285024Z",
       "score": 85
     },
     {
@@ -1839,7 +1839,7 @@
       "doc_number": "DF",
       "parcel_id": "C0080722006",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590475Z",
+      "scraped_at": "2026-11-28T15:53:54.284993Z",
       "score": 85
     },
     {
@@ -1860,7 +1860,7 @@
       "doc_number": "BS",
       "parcel_id": "N0001260021",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590486Z",
+      "scraped_at": "2026-11-28T15:53:54.285008Z",
       "score": 85
     },
     {
@@ -1881,7 +1881,7 @@
       "doc_number": "BS",
       "parcel_id": "E0100108005",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590471Z",
+      "scraped_at": "2026-11-28T15:53:54.284986Z",
       "score": 85
     },
     {
@@ -1902,7 +1902,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050727004",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590461Z",
+      "scraped_at": "2026-11-28T15:53:54.284972Z",
       "score": 85
     },
     {
@@ -1923,7 +1923,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000638017",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590466Z",
+      "scraped_at": "2026-11-28T15:53:54.284980Z",
       "score": 85
     },
     {
@@ -1944,7 +1944,7 @@
       "doc_number": "BS",
       "parcel_id": "W0001956015",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590453Z",
+      "scraped_at": "2026-11-28T15:53:54.284963Z",
       "score": 85
     },
     {
@@ -1965,7 +1965,7 @@
       "doc_number": "WD",
       "parcel_id": "W0001590019",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590435Z",
+      "scraped_at": "2026-11-28T15:53:54.284940Z",
       "score": 85
     },
     {
@@ -1986,7 +1986,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050401022",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590410Z",
+      "scraped_at": "2026-11-28T15:53:54.284904Z",
       "score": 85
     },
     {
@@ -2007,7 +2007,7 @@
       "doc_number": "BS",
       "parcel_id": "E0000948031",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-11-27T17:04:53.590396Z",
+      "scraped_at": "2026-11-28T15:53:54.284888Z",
       "score": 85
     },
     {
@@ -2028,7 +2028,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090423022",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711781Z",
+      "scraped_at": "2026-11-28T15:53:54.376088Z",
       "score": 62
     },
     {
@@ -2049,7 +2049,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070222016",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711763Z",
+      "scraped_at": "2026-11-28T15:53:54.376064Z",
       "score": 62
     },
     {
@@ -2070,7 +2070,7 @@
       "doc_number": "BS",
       "parcel_id": "E0000552021",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711750Z",
+      "scraped_at": "2026-11-28T15:53:54.376048Z",
       "score": 62
     },
     {
@@ -2091,7 +2091,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080593030",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711742Z",
+      "scraped_at": "2026-11-28T15:53:54.376037Z",
       "score": 62
     },
     {
@@ -2112,7 +2112,7 @@
       "doc_number": "BS",
       "parcel_id": "E0000800017B",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711738Z",
+      "scraped_at": "2026-11-28T15:53:54.376031Z",
       "score": 62
     },
     {
@@ -2133,7 +2133,7 @@
       "doc_number": "WD",
       "parcel_id": "C0090622036",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711717Z",
+      "scraped_at": "2026-11-28T15:53:54.376004Z",
       "score": 62
     },
     {
@@ -2154,7 +2154,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070141018",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711687Z",
+      "scraped_at": "2026-11-28T15:53:54.375965Z",
       "score": 62
     },
     {
@@ -2175,7 +2175,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060336004",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711673Z",
+      "scraped_at": "2026-11-28T15:53:54.375946Z",
       "score": 62
     },
     {
@@ -2196,7 +2196,7 @@
       "doc_number": "BS",
       "parcel_id": "S0002281013",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711661Z",
+      "scraped_at": "2026-11-28T15:53:54.375930Z",
       "score": 62
     },
     {
@@ -2217,7 +2217,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080375004",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711618Z",
+      "scraped_at": "2026-11-28T15:53:54.375890Z",
       "score": 62
     },
     {
@@ -2238,7 +2238,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090423020",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711601Z",
+      "scraped_at": "2026-11-28T15:53:54.375868Z",
       "score": 62
     },
     {
@@ -2259,7 +2259,7 @@
       "doc_number": "WD",
       "parcel_id": "C0080252024",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711597Z",
+      "scraped_at": "2026-11-28T15:53:54.375863Z",
       "score": 62
     },
     {
@@ -2280,7 +2280,7 @@
       "doc_number": "BS",
       "parcel_id": "C0081101017",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711581Z",
+      "scraped_at": "2026-11-28T15:53:54.375842Z",
       "score": 62
     },
     {
@@ -2301,7 +2301,7 @@
       "doc_number": "BS",
       "parcel_id": "E0000552017",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711585Z",
+      "scraped_at": "2026-11-28T15:53:54.375847Z",
       "score": 62
     },
     {
@@ -2322,7 +2322,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070400050",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711577Z",
+      "scraped_at": "2026-11-28T15:53:54.375836Z",
       "score": 62
     },
     {
@@ -2343,7 +2343,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090588018",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711550Z",
+      "scraped_at": "2026-11-28T15:53:54.375801Z",
       "score": 62
     },
     {
@@ -2364,7 +2364,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000490004",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711542Z",
+      "scraped_at": "2026-11-28T15:53:54.375790Z",
       "score": 62
     },
     {
@@ -2385,7 +2385,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060659044",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711534Z",
+      "scraped_at": "2026-11-28T15:53:54.375779Z",
       "score": 62
     },
     {
@@ -2406,7 +2406,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070382020",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711525Z",
+      "scraped_at": "2026-11-28T15:53:54.375769Z",
       "score": 62
     },
     {
@@ -2427,7 +2427,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080986025",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711433Z",
+      "scraped_at": "2026-11-28T15:53:54.375649Z",
       "score": 62
     },
     {
@@ -2448,7 +2448,7 @@
       "doc_number": "BS",
       "parcel_id": "S0002601007",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711437Z",
+      "scraped_at": "2026-11-28T15:53:54.375655Z",
       "score": 62
     },
     {
@@ -2469,7 +2469,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080708030",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711400Z",
+      "scraped_at": "2026-11-28T15:53:54.375606Z",
       "score": 62
     },
     {
@@ -2490,7 +2490,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090526012",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711396Z",
+      "scraped_at": "2026-11-28T15:53:54.375601Z",
       "score": 62
     },
     {
@@ -2511,7 +2511,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060571018",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711362Z",
+      "scraped_at": "2026-11-28T15:53:54.375556Z",
       "score": 62
     },
     {
@@ -2532,7 +2532,7 @@
       "doc_number": "WD",
       "parcel_id": "C0090713014",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711357Z",
+      "scraped_at": "2026-11-28T15:53:54.375550Z",
       "score": 62
     },
     {
@@ -2553,7 +2553,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090646002",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711341Z",
+      "scraped_at": "2026-11-28T15:53:54.375528Z",
       "score": 62
     },
     {
@@ -2574,7 +2574,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070409008",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711345Z",
+      "scraped_at": "2026-11-28T15:53:54.375534Z",
       "score": 62
     },
     {
@@ -2595,7 +2595,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090950038",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711316Z",
+      "scraped_at": "2026-11-28T15:53:54.375496Z",
       "score": 62
     },
     {
@@ -2616,7 +2616,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090606014",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711291Z",
+      "scraped_at": "2026-11-28T15:53:54.375463Z",
       "score": 62
     },
     {
@@ -2637,7 +2637,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090606014",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711239Z",
+      "scraped_at": "2026-11-28T15:53:54.375395Z",
       "score": 62
     },
     {
@@ -2658,7 +2658,7 @@
       "doc_number": "WD",
       "parcel_id": "C0090423030",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711729Z",
+      "scraped_at": "2026-11-28T15:53:54.376021Z",
       "score": 58
     },
     {
@@ -2679,7 +2679,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070256010",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711713Z",
+      "scraped_at": "2026-11-28T15:53:54.375999Z",
       "score": 58
     },
     {
@@ -2700,7 +2700,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060092008",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711700Z",
+      "scraped_at": "2026-11-28T15:53:54.375982Z",
       "score": 58
     },
     {
@@ -2721,7 +2721,7 @@
       "doc_number": "WD",
       "parcel_id": "C0070348018",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711665Z",
+      "scraped_at": "2026-11-28T15:53:54.375936Z",
       "score": 58
     },
     {
@@ -2742,7 +2742,7 @@
       "doc_number": "BS",
       "parcel_id": "S0002281012",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711614Z",
+      "scraped_at": "2026-11-28T15:53:54.375884Z",
       "score": 58
     },
     {
@@ -2763,7 +2763,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080424146",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711573Z",
+      "scraped_at": "2026-11-28T15:53:54.375831Z",
       "score": 58
     },
     {
@@ -2784,7 +2784,7 @@
       "doc_number": "BS",
       "parcel_id": "S0080820030",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711562Z",
+      "scraped_at": "2026-11-28T15:53:54.375817Z",
       "score": 58
     },
     {
@@ -2805,7 +2805,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000645006",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711558Z",
+      "scraped_at": "2026-11-28T15:53:54.375812Z",
       "score": 58
     },
     {
@@ -2826,7 +2826,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080510018",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711505Z",
+      "scraped_at": "2026-11-28T15:53:54.375744Z",
       "score": 58
     },
     {
@@ -2847,7 +2847,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090595010",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711498Z",
+      "scraped_at": "2026-11-28T15:53:54.375736Z",
       "score": 58
     },
     {
@@ -2868,7 +2868,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060505038",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711486Z",
+      "scraped_at": "2026-11-28T15:53:54.375719Z",
       "score": 58
     },
     {
@@ -2889,7 +2889,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070469009",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711454Z",
+      "scraped_at": "2026-11-28T15:53:54.375677Z",
       "score": 58
     },
     {
@@ -2910,7 +2910,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080393022",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711445Z",
+      "scraped_at": "2026-11-28T15:53:54.375665Z",
       "score": 58
     },
     {
@@ -2931,7 +2931,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070436008",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711421Z",
+      "scraped_at": "2026-11-28T15:53:54.375633Z",
       "score": 58
     },
     {
@@ -2952,7 +2952,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070128003",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711383Z",
+      "scraped_at": "2026-11-28T15:53:54.375585Z",
       "score": 58
     },
     {
@@ -2973,7 +2973,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090148048",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711371Z",
+      "scraped_at": "2026-11-28T15:53:54.375568Z",
       "score": 58
     },
     {
@@ -2994,7 +2994,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060531006",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711349Z",
+      "scraped_at": "2026-11-28T15:53:54.375539Z",
       "score": 58
     },
     {
@@ -3015,7 +3015,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080337002",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711324Z",
+      "scraped_at": "2026-11-28T15:53:54.375507Z",
       "score": 58
     },
     {
@@ -3036,7 +3036,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000338017",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711320Z",
+      "scraped_at": "2026-11-28T15:53:54.375502Z",
       "score": 58
     },
     {
@@ -3057,7 +3057,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080875002",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711295Z",
+      "scraped_at": "2026-11-28T15:53:54.375469Z",
       "score": 58
     },
     {
@@ -3078,7 +3078,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070409010",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711791Z",
+      "scraped_at": "2026-11-28T15:53:54.376101Z",
       "score": 54
     },
     {
@@ -3099,7 +3099,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000400009",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711771Z",
+      "scraped_at": "2026-11-28T15:53:54.376075Z",
       "score": 54
     },
     {
@@ -3120,7 +3120,7 @@
       "doc_number": "WD",
       "parcel_id": "E0000552021B",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711754Z",
+      "scraped_at": "2026-11-28T15:53:54.376053Z",
       "score": 54
     },
     {
@@ -3141,7 +3141,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080339020",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711725Z",
+      "scraped_at": "2026-11-28T15:53:54.376015Z",
       "score": 54
     },
     {
@@ -3162,7 +3162,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060472020",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711721Z",
+      "scraped_at": "2026-11-28T15:53:54.376010Z",
       "score": 54
     },
     {
@@ -3183,7 +3183,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070140040",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711704Z",
+      "scraped_at": "2026-11-28T15:53:54.375987Z",
       "score": 54
     },
     {
@@ -3204,7 +3204,7 @@
       "doc_number": "WD",
       "parcel_id": "E0000552017B",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711696Z",
+      "scraped_at": "2026-11-28T15:53:54.375976Z",
       "score": 54
     },
     {
@@ -3225,7 +3225,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090897006",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711692Z",
+      "scraped_at": "2026-11-28T15:53:54.375971Z",
       "score": 54
     },
     {
@@ -3246,7 +3246,7 @@
       "doc_number": "WD",
       "parcel_id": "N0001821026",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711509Z",
+      "scraped_at": "2026-11-28T15:53:54.375750Z",
       "score": 54
     },
     {
@@ -3267,7 +3267,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090199048",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711481Z",
+      "scraped_at": "2026-11-28T15:53:54.375714Z",
       "score": 54
     },
     {
@@ -3288,7 +3288,7 @@
       "doc_number": "WD",
       "parcel_id": "W0000700015",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711425Z",
+      "scraped_at": "2026-11-28T15:53:54.375639Z",
       "score": 54
     },
     {
@@ -3309,7 +3309,7 @@
       "doc_number": "WD",
       "parcel_id": "C0060763006",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711412Z",
+      "scraped_at": "2026-11-28T15:53:54.375622Z",
       "score": 54
     },
     {
@@ -3330,7 +3330,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090743008",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711388Z",
+      "scraped_at": "2026-11-28T15:53:54.375590Z",
       "score": 54
     },
     {
@@ -3351,7 +3351,7 @@
       "doc_number": "WD",
       "parcel_id": "S0000236031",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711375Z",
+      "scraped_at": "2026-11-28T15:53:54.375574Z",
       "score": 54
     },
     {
@@ -3372,7 +3372,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090350048",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711329Z",
+      "scraped_at": "2026-11-28T15:53:54.375513Z",
       "score": 54
     },
     {
@@ -3393,7 +3393,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090715018",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711308Z",
+      "scraped_at": "2026-11-28T15:53:54.375485Z",
       "score": 54
     },
     {
@@ -3414,7 +3414,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070166040",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711300Z",
+      "scraped_at": "2026-11-28T15:53:54.375474Z",
       "score": 54
     },
     {
@@ -3435,7 +3435,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060263004",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711287Z",
+      "scraped_at": "2026-11-28T15:53:54.375457Z",
       "score": 54
     },
     {
@@ -3456,7 +3456,7 @@
       "doc_number": "BS",
       "parcel_id": "N0001786009",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711282Z",
+      "scraped_at": "2026-11-28T15:53:54.375451Z",
       "score": 54
     },
     {
@@ -3477,7 +3477,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070255002",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711269Z",
+      "scraped_at": "2026-11-28T15:53:54.375435Z",
       "score": 54
     },
     {
@@ -3498,7 +3498,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090844044",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711257Z",
+      "scraped_at": "2026-11-28T15:53:54.375418Z",
       "score": 54
     },
     {
@@ -3519,7 +3519,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060488020",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711234Z",
+      "scraped_at": "2026-11-28T15:53:54.375388Z",
       "score": 54
     },
     {
@@ -3540,7 +3540,7 @@
       "doc_number": "BS",
       "parcel_id": "C0081053064",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711787Z",
+      "scraped_at": "2026-11-28T15:53:54.376096Z",
       "score": 50
     },
     {
@@ -3561,7 +3561,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070406071",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711775Z",
+      "scraped_at": "2026-11-28T15:53:54.376080Z",
       "score": 50
     },
     {
@@ -3582,7 +3582,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000387030",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711767Z",
+      "scraped_at": "2026-11-28T15:53:54.376069Z",
       "score": 50
     },
     {
@@ -3603,7 +3603,7 @@
       "doc_number": "BS",
       "parcel_id": "S0080885030",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711758Z",
+      "scraped_at": "2026-11-28T15:53:54.376059Z",
       "score": 50
     },
     {
@@ -3624,7 +3624,7 @@
       "doc_number": "BS",
       "parcel_id": "C0081053071",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711746Z",
+      "scraped_at": "2026-11-28T15:53:54.376042Z",
       "score": 50
     },
     {
@@ -3645,7 +3645,7 @@
       "doc_number": "BS",
       "parcel_id": "S0001223004B",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711709Z",
+      "scraped_at": "2026-11-28T15:53:54.375993Z",
       "score": 50
     },
     {
@@ -3666,7 +3666,7 @@
       "doc_number": "BS",
       "parcel_id": "E0000879033",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711677Z",
+      "scraped_at": "2026-11-28T15:53:54.375952Z",
       "score": 50
     },
     {
@@ -3687,7 +3687,7 @@
       "doc_number": "BS",
       "parcel_id": "E0000879022",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711681Z",
+      "scraped_at": "2026-11-28T15:53:54.375957Z",
       "score": 50
     },
     {
@@ -3708,7 +3708,7 @@
       "doc_number": "BS",
       "parcel_id": "S0071178006",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711669Z",
+      "scraped_at": "2026-11-28T15:53:54.375941Z",
       "score": 50
     },
     {
@@ -3729,7 +3729,7 @@
       "doc_number": "BS",
       "parcel_id": "E0120286027",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711636Z",
+      "scraped_at": "2026-11-28T15:53:54.375898Z",
       "score": 50
     },
     {
@@ -3750,7 +3750,7 @@
       "doc_number": "BS",
       "parcel_id": "S0002281011",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711640Z",
+      "scraped_at": "2026-11-28T15:53:54.375904Z",
       "score": 50
     },
     {
@@ -3771,7 +3771,7 @@
       "doc_number": "BS",
       "parcel_id": "E0120313006",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711645Z",
+      "scraped_at": "2026-11-28T15:53:54.375909Z",
       "score": 50
     },
     {
@@ -3792,7 +3792,7 @@
       "doc_number": "BS",
       "parcel_id": "E0120286031",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711649Z",
+      "scraped_at": "2026-11-28T15:53:54.375914Z",
       "score": 50
     },
     {
@@ -3813,7 +3813,7 @@
       "doc_number": "BS",
       "parcel_id": "E0120286025",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711653Z",
+      "scraped_at": "2026-11-28T15:53:54.375920Z",
       "score": 50
     },
     {
@@ -3834,7 +3834,7 @@
       "doc_number": "BS",
       "parcel_id": "E0120286024",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711657Z",
+      "scraped_at": "2026-11-28T15:53:54.375925Z",
       "score": 50
     },
     {
@@ -3855,7 +3855,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060403022",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711610Z",
+      "scraped_at": "2026-11-28T15:53:54.375879Z",
       "score": 50
     },
     {
@@ -3876,7 +3876,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070165028",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711606Z",
+      "scraped_at": "2026-11-28T15:53:54.375874Z",
       "score": 50
     },
     {
@@ -3897,7 +3897,7 @@
       "doc_number": "BS",
       "parcel_id": "S0080451009",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711589Z",
+      "scraped_at": "2026-11-28T15:53:54.375852Z",
       "score": 50
     },
     {
@@ -3918,7 +3918,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000992010",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711593Z",
+      "scraped_at": "2026-11-28T15:53:54.375858Z",
       "score": 50
     },
     {
@@ -3939,7 +3939,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060726034",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711566Z",
+      "scraped_at": "2026-11-28T15:53:54.375823Z",
       "score": 50
     },
     {
@@ -3960,7 +3960,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000153009",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711554Z",
+      "scraped_at": "2026-11-28T15:53:54.375806Z",
       "score": 50
     },
     {
@@ -3981,7 +3981,7 @@
       "doc_number": "BS",
       "parcel_id": "E0000615025",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711546Z",
+      "scraped_at": "2026-11-28T15:53:54.375796Z",
       "score": 50
     },
     {
@@ -4002,7 +4002,7 @@
       "doc_number": "WD",
       "parcel_id": "C0060351018",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711538Z",
+      "scraped_at": "2026-11-28T15:53:54.375785Z",
       "score": 50
     },
     {
@@ -4023,7 +4023,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000120008",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711530Z",
+      "scraped_at": "2026-11-28T15:53:54.375774Z",
       "score": 50
     },
     {
@@ -4044,7 +4044,7 @@
       "doc_number": "BS",
       "parcel_id": "S0002452011",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711521Z",
+      "scraped_at": "2026-11-28T15:53:54.375763Z",
       "score": 50
     },
     {
@@ -4065,7 +4065,7 @@
       "doc_number": "BS",
       "parcel_id": "S0053315011",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711517Z",
+      "scraped_at": "2026-11-28T15:53:54.375758Z",
       "score": 50
     },
     {
@@ -4086,7 +4086,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080309083",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711490Z",
+      "scraped_at": "2026-11-28T15:53:54.375725Z",
       "score": 50
     },
     {
@@ -4107,7 +4107,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080176008",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711494Z",
+      "scraped_at": "2026-11-28T15:53:54.375731Z",
       "score": 50
     },
     {
@@ -4128,7 +4128,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050553042",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711477Z",
+      "scraped_at": "2026-11-28T15:53:54.375708Z",
       "score": 50
     },
     {
@@ -4149,7 +4149,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060508018",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711473Z",
+      "scraped_at": "2026-11-28T15:53:54.375702Z",
       "score": 50
     },
     {
@@ -4170,7 +4170,7 @@
       "doc_number": "BS",
       "parcel_id": "S0001711014",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711469Z",
+      "scraped_at": "2026-11-28T15:53:54.375697Z",
       "score": 50
     },
     {
@@ -4191,7 +4191,7 @@
       "doc_number": "BS",
       "parcel_id": "C0081053068",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711461Z",
+      "scraped_at": "2026-11-28T15:53:54.375686Z",
       "score": 50
     },
     {
@@ -4212,7 +4212,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000632001",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711465Z",
+      "scraped_at": "2026-11-28T15:53:54.375692Z",
       "score": 50
     },
     {
@@ -4233,7 +4233,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000181013",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711449Z",
+      "scraped_at": "2026-11-28T15:53:54.375671Z",
       "score": 50
     },
     {
@@ -4254,7 +4254,7 @@
       "doc_number": "BS",
       "parcel_id": "S0071634019",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711441Z",
+      "scraped_at": "2026-11-28T15:53:54.375660Z",
       "score": 50
     },
     {
@@ -4275,7 +4275,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000703004",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711429Z",
+      "scraped_at": "2026-11-28T15:53:54.375644Z",
       "score": 50
     },
     {
@@ -4296,7 +4296,7 @@
       "doc_number": "BS",
       "parcel_id": "S0080745025",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711417Z",
+      "scraped_at": "2026-11-28T15:53:54.375628Z",
       "score": 50
     },
     {
@@ -4317,7 +4317,7 @@
       "doc_number": "WD",
       "parcel_id": "C0060727044",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711408Z",
+      "scraped_at": "2026-11-28T15:53:54.375617Z",
       "score": 50
     },
     {
@@ -4338,7 +4338,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080454006",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711404Z",
+      "scraped_at": "2026-11-28T15:53:54.375612Z",
       "score": 50
     },
     {
@@ -4359,7 +4359,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060505038",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711392Z",
+      "scraped_at": "2026-11-28T15:53:54.375596Z",
       "score": 50
     },
     {
@@ -4380,7 +4380,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080694011",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711380Z",
+      "scraped_at": "2026-11-28T15:53:54.375579Z",
       "score": 50
     },
     {
@@ -4401,7 +4401,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080986005",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711366Z",
+      "scraped_at": "2026-11-28T15:53:54.375562Z",
       "score": 50
     },
     {
@@ -4422,7 +4422,7 @@
       "doc_number": "WD",
       "parcel_id": "S0080745019",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711353Z",
+      "scraped_at": "2026-11-28T15:53:54.375545Z",
       "score": 50
     },
     {
@@ -4443,7 +4443,7 @@
       "doc_number": "BS",
       "parcel_id": "S0071282007",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711333Z",
+      "scraped_at": "2026-11-28T15:53:54.375518Z",
       "score": 50
     },
     {
@@ -4464,7 +4464,7 @@
       "doc_number": "WD",
       "parcel_id": "E0000948003",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711337Z",
+      "scraped_at": "2026-11-28T15:53:54.375523Z",
       "score": 50
     },
     {
@@ -4485,7 +4485,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050685052",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711312Z",
+      "scraped_at": "2026-11-28T15:53:54.375491Z",
       "score": 50
     },
     {
@@ -4506,7 +4506,7 @@
       "doc_number": "WD",
       "parcel_id": "S0002280009",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711304Z",
+      "scraped_at": "2026-11-28T15:53:54.375480Z",
       "score": 50
     },
     {
@@ -4527,7 +4527,7 @@
       "doc_number": "BS",
       "parcel_id": "N0001040001",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711273Z",
+      "scraped_at": "2026-11-28T15:53:54.375440Z",
       "score": 50
     },
     {
@@ -4548,7 +4548,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080670006",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711277Z",
+      "scraped_at": "2026-11-28T15:53:54.375446Z",
       "score": 50
     },
     {
@@ -4569,7 +4569,7 @@
       "doc_number": "BS",
       "parcel_id": "W0000510022B",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711265Z",
+      "scraped_at": "2026-11-28T15:53:54.375429Z",
       "score": 50
     },
     {
@@ -4590,7 +4590,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050227004",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711261Z",
+      "scraped_at": "2026-11-28T15:53:54.375424Z",
       "score": 50
     },
     {
@@ -4611,7 +4611,7 @@
       "doc_number": "BS",
       "parcel_id": "E0000258020",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711252Z",
+      "scraped_at": "2026-11-28T15:53:54.375413Z",
       "score": 50
     },
     {
@@ -4632,7 +4632,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080833006",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711248Z",
+      "scraped_at": "2026-11-28T15:53:54.375407Z",
       "score": 50
     },
     {
@@ -4653,7 +4653,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000352001",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711244Z",
+      "scraped_at": "2026-11-28T15:53:54.375401Z",
       "score": 50
     },
     {
@@ -4674,7 +4674,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090175010",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711215Z",
+      "scraped_at": "2026-11-28T15:53:54.375367Z",
       "score": 50
     },
     {
@@ -4695,7 +4695,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090175012",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-11-27T17:04:53.711228Z",
+      "scraped_at": "2026-11-28T15:53:54.375381Z",
       "score": 50
     }
   ]
