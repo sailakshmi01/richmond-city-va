@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated": "2026-12-08T19:12:55.037498Z",
+    "generated": "2026-12-09T21:54:47.196076Z",
     "lookback_days": 30,
-    "total_records": 454,
+    "total_records": 457,
     "by_jurisdiction": {
       "Richmond City": 223,
-      "Henrico County": 231
+      "Henrico County": 234
     },
     "by_type": {
       "Foreclosure / Forced Sale": 95,
-      "Henrico Distressed Sale": 231,
+      "Henrico Distressed Sale": 234,
       "Special Financing": 128
     },
     "sources": [
@@ -36,7 +36,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000487001",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987270Z",
+      "scraped_at": "2026-12-09T21:54:35.252318Z",
       "score": 97
     },
     {
@@ -57,7 +57,7 @@
       "doc_number": "DF",
       "parcel_id": "N0000892022",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987274Z",
+      "scraped_at": "2026-12-09T21:54:35.252324Z",
       "score": 97
     },
     {
@@ -78,7 +78,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000388064",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987247Z",
+      "scraped_at": "2026-12-09T21:54:35.252287Z",
       "score": 97
     },
     {
@@ -99,7 +99,7 @@
       "doc_number": "DF",
       "parcel_id": "W0000904019",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987237Z",
+      "scraped_at": "2026-12-09T21:54:35.252274Z",
       "score": 97
     },
     {
@@ -120,7 +120,7 @@
       "doc_number": "DF",
       "parcel_id": "C0090350014",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987217Z",
+      "scraped_at": "2026-12-09T21:54:35.252249Z",
       "score": 97
     },
     {
@@ -141,7 +141,7 @@
       "doc_number": "BS",
       "parcel_id": "S0060392017",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987194Z",
+      "scraped_at": "2026-12-09T21:54:35.252219Z",
       "score": 97
     },
     {
@@ -162,7 +162,7 @@
       "doc_number": "BS",
       "parcel_id": "S0002915001",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987175Z",
+      "scraped_at": "2026-12-09T21:54:35.252194Z",
       "score": 97
     },
     {
@@ -183,7 +183,7 @@
       "doc_number": "BS",
       "parcel_id": "S0002792010",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987179Z",
+      "scraped_at": "2026-12-09T21:54:35.252199Z",
       "score": 97
     },
     {
@@ -204,7 +204,7 @@
       "doc_number": "BS",
       "parcel_id": "S0001226006",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987167Z",
+      "scraped_at": "2026-12-09T21:54:35.252183Z",
       "score": 97
     },
     {
@@ -225,7 +225,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000549012",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987154Z",
+      "scraped_at": "2026-12-09T21:54:35.252167Z",
       "score": 97
     },
     {
@@ -246,7 +246,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080294012",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987141Z",
+      "scraped_at": "2026-12-09T21:54:35.252150Z",
       "score": 97
     },
     {
@@ -267,7 +267,7 @@
       "doc_number": "DF",
       "parcel_id": "E0110144017",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987133Z",
+      "scraped_at": "2026-12-09T21:54:35.252139Z",
       "score": 97
     },
     {
@@ -288,7 +288,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000346024",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986994Z",
+      "scraped_at": "2026-12-09T21:54:35.251977Z",
       "score": 97
     },
     {
@@ -309,7 +309,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050686054",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986978Z",
+      "scraped_at": "2026-12-09T21:54:35.251957Z",
       "score": 97
     },
     {
@@ -330,7 +330,7 @@
       "doc_number": "BS",
       "parcel_id": "S0071677018",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986968Z",
+      "scraped_at": "2026-12-09T21:54:35.251944Z",
       "score": 97
     },
     {
@@ -351,7 +351,7 @@
       "doc_number": "BS",
       "parcel_id": "N0180531014",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986955Z",
+      "scraped_at": "2026-12-09T21:54:35.251927Z",
       "score": 97
     },
     {
@@ -372,7 +372,7 @@
       "doc_number": "BS",
       "parcel_id": "N0170549020",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986941Z",
+      "scraped_at": "2026-12-09T21:54:35.251908Z",
       "score": 97
     },
     {
@@ -393,7 +393,7 @@
       "doc_number": "BS",
       "parcel_id": "S0080487019",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986930Z",
+      "scraped_at": "2026-12-09T21:54:35.251894Z",
       "score": 97
     },
     {
@@ -414,7 +414,7 @@
       "doc_number": "DF",
       "parcel_id": "S0071229025",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987289Z",
+      "scraped_at": "2026-12-09T21:54:35.252342Z",
       "score": 93
     },
     {
@@ -435,7 +435,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050482034",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987278Z",
+      "scraped_at": "2026-12-09T21:54:35.252329Z",
       "score": 93
     },
     {
@@ -456,7 +456,7 @@
       "doc_number": "BS",
       "parcel_id": "N0002181006",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987266Z",
+      "scraped_at": "2026-12-09T21:54:35.252313Z",
       "score": 93
     },
     {
@@ -477,7 +477,7 @@
       "doc_number": "BS",
       "parcel_id": "S0090459003",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987262Z",
+      "scraped_at": "2026-12-09T21:54:35.252307Z",
       "score": 93
     },
     {
@@ -498,7 +498,7 @@
       "doc_number": "BS",
       "parcel_id": "S0080844042",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987204Z",
+      "scraped_at": "2026-12-09T21:54:35.252233Z",
       "score": 93
     },
     {
@@ -519,7 +519,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050685074",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987163Z",
+      "scraped_at": "2026-12-09T21:54:35.252178Z",
       "score": 93
     },
     {
@@ -540,7 +540,7 @@
       "doc_number": "WD",
       "parcel_id": "N0000572036",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987094Z",
+      "scraped_at": "2026-12-09T21:54:35.252089Z",
       "score": 93
     },
     {
@@ -561,7 +561,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000387032",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987031Z",
+      "scraped_at": "2026-12-09T21:54:35.252007Z",
       "score": 93
     },
     {
@@ -582,7 +582,7 @@
       "doc_number": "BS",
       "parcel_id": "S0002921011",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986999Z",
+      "scraped_at": "2026-12-09T21:54:35.251985Z",
       "score": 93
     },
     {
@@ -603,7 +603,7 @@
       "doc_number": "BS",
       "parcel_id": "C0040250020",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986982Z",
+      "scraped_at": "2026-12-09T21:54:35.251963Z",
       "score": 93
     },
     {
@@ -624,7 +624,7 @@
       "doc_number": "DF",
       "parcel_id": "C0050225052",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986913Z",
+      "scraped_at": "2026-12-09T21:54:35.251874Z",
       "score": 93
     },
     {
@@ -645,7 +645,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000234042",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986838Z",
+      "scraped_at": "2026-12-09T21:54:35.251775Z",
       "score": 93
     },
     {
@@ -666,7 +666,7 @@
       "doc_number": "BS",
       "parcel_id": "S0002794013",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986832Z",
+      "scraped_at": "2026-12-09T21:54:35.251768Z",
       "score": 93
     },
     {
@@ -687,7 +687,7 @@
       "doc_number": "BS",
       "parcel_id": "S0090224010",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986824Z",
+      "scraped_at": "2026-12-09T21:54:35.251758Z",
       "score": 93
     },
     {
@@ -708,7 +708,7 @@
       "doc_number": "BS",
       "parcel_id": "N0001153013",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987254Z",
+      "scraped_at": "2026-12-09T21:54:35.252296Z",
       "score": 89
     },
     {
@@ -729,7 +729,7 @@
       "doc_number": "DF",
       "parcel_id": "W0000147037",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987243Z",
+      "scraped_at": "2026-12-09T21:54:35.252282Z",
       "score": 89
     },
     {
@@ -750,7 +750,7 @@
       "doc_number": "WD",
       "parcel_id": "W0001076033",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987221Z",
+      "scraped_at": "2026-12-09T21:54:35.252255Z",
       "score": 89
     },
     {
@@ -771,7 +771,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000619082",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987183Z",
+      "scraped_at": "2026-12-09T21:54:35.252206Z",
       "score": 89
     },
     {
@@ -792,7 +792,7 @@
       "doc_number": "BS",
       "parcel_id": "N0001164026",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987171Z",
+      "scraped_at": "2026-12-09T21:54:35.252188Z",
       "score": 89
     },
     {
@@ -813,7 +813,7 @@
       "doc_number": "BS",
       "parcel_id": "W0190167019",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987129Z",
+      "scraped_at": "2026-12-09T21:54:35.252134Z",
       "score": 89
     },
     {
@@ -834,7 +834,7 @@
       "doc_number": "BS",
       "parcel_id": "S0002454004",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987121Z",
+      "scraped_at": "2026-12-09T21:54:35.252121Z",
       "score": 89
     },
     {
@@ -855,7 +855,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050963020",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987107Z",
+      "scraped_at": "2026-12-09T21:54:35.252105Z",
       "score": 89
     },
     {
@@ -876,7 +876,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000985006",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987086Z",
+      "scraped_at": "2026-12-09T21:54:35.252078Z",
       "score": 89
     },
     {
@@ -897,7 +897,7 @@
       "doc_number": "BS",
       "parcel_id": "S0071227020",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987069Z",
+      "scraped_at": "2026-12-09T21:54:35.252057Z",
       "score": 89
     },
     {
@@ -918,7 +918,7 @@
       "doc_number": "DF",
       "parcel_id": "C0090320032",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987043Z",
+      "scraped_at": "2026-12-09T21:54:35.252023Z",
       "score": 89
     },
     {
@@ -939,7 +939,7 @@
       "doc_number": "BS",
       "parcel_id": "C0040291020",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987027Z",
+      "scraped_at": "2026-12-09T21:54:35.252002Z",
       "score": 89
     },
     {
@@ -960,7 +960,7 @@
       "doc_number": "BS",
       "parcel_id": "S0071229032",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987019Z",
+      "scraped_at": "2026-12-09T21:54:35.251991Z",
       "score": 89
     },
     {
@@ -981,7 +981,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000457008",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986964Z",
+      "scraped_at": "2026-12-09T21:54:35.251938Z",
       "score": 89
     },
     {
@@ -1002,7 +1002,7 @@
       "doc_number": "BS",
       "parcel_id": "E0120334004",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986951Z",
+      "scraped_at": "2026-12-09T21:54:35.251922Z",
       "score": 89
     },
     {
@@ -1023,7 +1023,7 @@
       "doc_number": "DF",
       "parcel_id": "S0000151003",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986959Z",
+      "scraped_at": "2026-12-09T21:54:35.251933Z",
       "score": 89
     },
     {
@@ -1044,7 +1044,7 @@
       "doc_number": "DF",
       "parcel_id": "C0080309012",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986925Z",
+      "scraped_at": "2026-12-09T21:54:35.251888Z",
       "score": 89
     },
     {
@@ -1065,7 +1065,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050095018",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986887Z",
+      "scraped_at": "2026-12-09T21:54:35.251839Z",
       "score": 89
     },
     {
@@ -1086,7 +1086,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060469020",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986850Z",
+      "scraped_at": "2026-12-09T21:54:35.251791Z",
       "score": 89
     },
     {
@@ -1107,7 +1107,7 @@
       "doc_number": "WD",
       "parcel_id": "E0120230012",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987293Z",
+      "scraped_at": "2026-12-09T21:54:35.252348Z",
       "score": 85
     },
     {
@@ -1128,7 +1128,7 @@
       "doc_number": "BS",
       "parcel_id": "E0000095003",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987282Z",
+      "scraped_at": "2026-12-09T21:54:35.252334Z",
       "score": 85
     },
     {
@@ -1149,7 +1149,7 @@
       "doc_number": "WD",
       "parcel_id": "N0001270019",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987258Z",
+      "scraped_at": "2026-12-09T21:54:35.252302Z",
       "score": 85
     },
     {
@@ -1170,7 +1170,7 @@
       "doc_number": "BS",
       "parcel_id": "N0001150003",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987233Z",
+      "scraped_at": "2026-12-09T21:54:35.252266Z",
       "score": 85
     },
     {
@@ -1191,7 +1191,7 @@
       "doc_number": "BS",
       "parcel_id": "N0180532016",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987225Z",
+      "scraped_at": "2026-12-09T21:54:35.252260Z",
       "score": 85
     },
     {
@@ -1212,7 +1212,7 @@
       "doc_number": "DF",
       "parcel_id": "C0011004006",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987213Z",
+      "scraped_at": "2026-12-09T21:54:35.252244Z",
       "score": 85
     },
     {
@@ -1233,7 +1233,7 @@
       "doc_number": "BS",
       "parcel_id": "S0080706034",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987208Z",
+      "scraped_at": "2026-12-09T21:54:35.252238Z",
       "score": 85
     },
     {
@@ -1254,7 +1254,7 @@
       "doc_number": "DF",
       "parcel_id": "C0080714017",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987200Z",
+      "scraped_at": "2026-12-09T21:54:35.252227Z",
       "score": 85
     },
     {
@@ -1275,7 +1275,7 @@
       "doc_number": "BS",
       "parcel_id": "W0190272012",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987187Z",
+      "scraped_at": "2026-12-09T21:54:35.252211Z",
       "score": 85
     },
     {
@@ -1296,7 +1296,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050776003",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987159Z",
+      "scraped_at": "2026-12-09T21:54:35.252172Z",
       "score": 85
     },
     {
@@ -1317,7 +1317,7 @@
       "doc_number": "DF",
       "parcel_id": "E0120282004",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987150Z",
+      "scraped_at": "2026-12-09T21:54:35.252158Z",
       "score": 85
     },
     {
@@ -1338,7 +1338,7 @@
       "doc_number": "WD",
       "parcel_id": "N0001270019",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987137Z",
+      "scraped_at": "2026-12-09T21:54:35.252145Z",
       "score": 85
     },
     {
@@ -1359,7 +1359,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070257007",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987125Z",
+      "scraped_at": "2026-12-09T21:54:35.252129Z",
       "score": 85
     },
     {
@@ -1380,7 +1380,7 @@
       "doc_number": "BS",
       "parcel_id": "S0071631011",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987111Z",
+      "scraped_at": "2026-12-09T21:54:35.252110Z",
       "score": 85
     },
     {
@@ -1401,7 +1401,7 @@
       "doc_number": "DF",
       "parcel_id": "S0000190015",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987117Z",
+      "scraped_at": "2026-12-09T21:54:35.252115Z",
       "score": 85
     },
     {
@@ -1422,7 +1422,7 @@
       "doc_number": "BS",
       "parcel_id": "S0071631007",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987090Z",
+      "scraped_at": "2026-12-09T21:54:35.252083Z",
       "score": 85
     },
     {
@@ -1443,7 +1443,7 @@
       "doc_number": "WD",
       "parcel_id": "N0000572034",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987102Z",
+      "scraped_at": "2026-12-09T21:54:35.252100Z",
       "score": 85
     },
     {
@@ -1464,7 +1464,7 @@
       "doc_number": "DF",
       "parcel_id": "W0000167002",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987082Z",
+      "scraped_at": "2026-12-09T21:54:35.252073Z",
       "score": 85
     },
     {
@@ -1485,7 +1485,7 @@
       "doc_number": "BS",
       "parcel_id": "W0190200005",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987078Z",
+      "scraped_at": "2026-12-09T21:54:35.252068Z",
       "score": 85
     },
     {
@@ -1506,7 +1506,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000244003",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987073Z",
+      "scraped_at": "2026-12-09T21:54:35.252062Z",
       "score": 85
     },
     {
@@ -1527,7 +1527,7 @@
       "doc_number": "BS",
       "parcel_id": "S0080706015",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987065Z",
+      "scraped_at": "2026-12-09T21:54:35.252052Z",
       "score": 85
     },
     {
@@ -1548,7 +1548,7 @@
       "doc_number": "DF",
       "parcel_id": "S0071282009",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987061Z",
+      "scraped_at": "2026-12-09T21:54:35.252047Z",
       "score": 85
     },
     {
@@ -1569,7 +1569,7 @@
       "doc_number": "DF",
       "parcel_id": "C0080427054",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987050Z",
+      "scraped_at": "2026-12-09T21:54:35.252031Z",
       "score": 85
     },
     {
@@ -1590,7 +1590,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000102005",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987056Z",
+      "scraped_at": "2026-12-09T21:54:35.252041Z",
       "score": 85
     },
     {
@@ -1611,7 +1611,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000946022",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987039Z",
+      "scraped_at": "2026-12-09T21:54:35.252018Z",
       "score": 85
     },
     {
@@ -1632,7 +1632,7 @@
       "doc_number": "WD",
       "parcel_id": "E0120291017",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987035Z",
+      "scraped_at": "2026-12-09T21:54:35.252012Z",
       "score": 85
     },
     {
@@ -1653,7 +1653,7 @@
       "doc_number": "BS",
       "parcel_id": "S0071133001",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.987023Z",
+      "scraped_at": "2026-12-09T21:54:35.251996Z",
       "score": 85
     },
     {
@@ -1674,7 +1674,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050227015",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986986Z",
+      "scraped_at": "2026-12-09T21:54:35.251969Z",
       "score": 85
     },
     {
@@ -1695,7 +1695,7 @@
       "doc_number": "BS",
       "parcel_id": "S0060442011",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986972Z",
+      "scraped_at": "2026-12-09T21:54:35.251949Z",
       "score": 85
     },
     {
@@ -1716,7 +1716,7 @@
       "doc_number": "DF",
       "parcel_id": "C0080877018",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986947Z",
+      "scraped_at": "2026-12-09T21:54:35.251916Z",
       "score": 85
     },
     {
@@ -1737,7 +1737,7 @@
       "doc_number": "BS",
       "parcel_id": "N0001260021",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986934Z",
+      "scraped_at": "2026-12-09T21:54:35.251902Z",
       "score": 85
     },
     {
@@ -1758,7 +1758,7 @@
       "doc_number": "WD",
       "parcel_id": "S0071534004",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986921Z",
+      "scraped_at": "2026-12-09T21:54:35.251880Z",
       "score": 85
     },
     {
@@ -1779,7 +1779,7 @@
       "doc_number": "WD",
       "parcel_id": "S0071227013",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986908Z",
+      "scraped_at": "2026-12-09T21:54:35.251868Z",
       "score": 85
     },
     {
@@ -1800,7 +1800,7 @@
       "doc_number": "DF",
       "parcel_id": "S0071677013",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986900Z",
+      "scraped_at": "2026-12-09T21:54:35.251854Z",
       "score": 85
     },
     {
@@ -1821,7 +1821,7 @@
       "doc_number": "BS",
       "parcel_id": "S0071230013",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986904Z",
+      "scraped_at": "2026-12-09T21:54:35.251862Z",
       "score": 85
     },
     {
@@ -1842,7 +1842,7 @@
       "doc_number": "DF",
       "parcel_id": "C0080722006",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986883Z",
+      "scraped_at": "2026-12-09T21:54:35.251834Z",
       "score": 85
     },
     {
@@ -1863,7 +1863,7 @@
       "doc_number": "BS",
       "parcel_id": "N0001260021",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986894Z",
+      "scraped_at": "2026-12-09T21:54:35.251848Z",
       "score": 85
     },
     {
@@ -1884,7 +1884,7 @@
       "doc_number": "BS",
       "parcel_id": "E0100108005",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986878Z",
+      "scraped_at": "2026-12-09T21:54:35.251828Z",
       "score": 85
     },
     {
@@ -1905,7 +1905,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050727004",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986868Z",
+      "scraped_at": "2026-12-09T21:54:35.251815Z",
       "score": 85
     },
     {
@@ -1926,7 +1926,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000638017",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986874Z",
+      "scraped_at": "2026-12-09T21:54:35.251822Z",
       "score": 85
     },
     {
@@ -1947,7 +1947,7 @@
       "doc_number": "BS",
       "parcel_id": "W0001956015",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986861Z",
+      "scraped_at": "2026-12-09T21:54:35.251805Z",
       "score": 85
     },
     {
@@ -1968,7 +1968,7 @@
       "doc_number": "WD",
       "parcel_id": "W0001590019",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986843Z",
+      "scraped_at": "2026-12-09T21:54:35.251782Z",
       "score": 85
     },
     {
@@ -1989,7 +1989,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050401022",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986818Z",
+      "scraped_at": "2026-12-09T21:54:35.251750Z",
       "score": 85
     },
     {
@@ -2010,11 +2010,11 @@
       "doc_number": "BS",
       "parcel_id": "E0000948031",
       "val_code": "Foreclosure, Forced Sale, etc.",
-      "scraped_at": "2026-12-08T19:12:26.986804Z",
+      "scraped_at": "2026-12-09T21:54:35.251733Z",
       "score": 85
     },
     {
-      "id": "henrico-cama-39005",
+      "id": "henrico-cama-39013",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2031,11 +2031,11 @@
       "doc_number": "6730/2295",
       "parcel_id": "821-679-6440",
       "val_code": "Res - Imprv < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.017757Z",
+      "scraped_at": "2026-12-09T21:54:47.171916Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-101826",
+      "id": "henrico-cama-101834",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2052,11 +2052,11 @@
       "doc_number": "6733/0571",
       "parcel_id": "736-776-8190",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017675Z",
+      "scraped_at": "2026-12-09T21:54:47.171835Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-51662",
+      "id": "henrico-cama-51670",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2073,11 +2073,11 @@
       "doc_number": "6733/0867",
       "parcel_id": "760-749-7482",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017643Z",
+      "scraped_at": "2026-12-09T21:54:47.171782Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-99228",
+      "id": "henrico-cama-99236",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2094,11 +2094,11 @@
       "doc_number": "6733/1691",
       "parcel_id": "793-738-8796",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017648Z",
+      "scraped_at": "2026-12-09T21:54:47.171808Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-80094",
+      "id": "henrico-cama-80102",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2115,11 +2115,11 @@
       "doc_number": "6734/2453",
       "parcel_id": "790-754-1300",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017603Z",
+      "scraped_at": "2026-12-09T21:54:47.171742Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-123700",
+      "id": "henrico-cama-123708",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2136,11 +2136,11 @@
       "doc_number": "6735/2381",
       "parcel_id": "786-771-4485",
       "val_code": "Motel/Hotel",
-      "scraped_at": "2026-12-08T19:12:55.017561Z",
+      "scraped_at": "2026-12-09T21:54:47.171694Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-91885",
+      "id": "henrico-cama-91893",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2157,11 +2157,11 @@
       "doc_number": "6737/1216",
       "parcel_id": "821-721-1477",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017499Z",
+      "scraped_at": "2026-12-09T21:54:47.171570Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-123268",
+      "id": "henrico-cama-123276",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2178,11 +2178,11 @@
       "doc_number": "6737/0589",
       "parcel_id": "824-716-4850",
       "val_code": "Vacant Residential",
-      "scraped_at": "2026-12-08T19:12:55.017506Z",
+      "scraped_at": "2026-12-09T21:54:47.171590Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-123269",
+      "id": "henrico-cama-123277",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2199,11 +2199,11 @@
       "doc_number": "6737/0585",
       "parcel_id": "824-716-5559",
       "val_code": "Vacant Residential",
-      "scraped_at": "2026-12-08T19:12:55.017510Z",
+      "scraped_at": "2026-12-09T21:54:47.171602Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-117650",
+      "id": "henrico-cama-117658",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2220,11 +2220,11 @@
       "doc_number": "6739/0374",
       "parcel_id": "732-763-3895",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017423Z",
+      "scraped_at": "2026-12-09T21:54:47.171502Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-66304",
+      "id": "henrico-cama-66312",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2241,11 +2241,11 @@
       "doc_number": "6739/0948",
       "parcel_id": "853-708-5485",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017399Z",
+      "scraped_at": "2026-12-09T21:54:47.171468Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-54897",
+      "id": "henrico-cama-54905",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2262,11 +2262,11 @@
       "doc_number": "6739/2312",
       "parcel_id": "816-722-4144",
       "val_code": "Vacant < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.017384Z",
+      "scraped_at": "2026-12-09T21:54:47.171445Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-104283",
+      "id": "henrico-cama-104291",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2283,11 +2283,11 @@
       "doc_number": "6740/1487",
       "parcel_id": "805-703-6654",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017357Z",
+      "scraped_at": "2026-12-09T21:54:47.171423Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-13851",
+      "id": "henrico-cama-13859",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2304,11 +2304,11 @@
       "doc_number": "6743/0367",
       "parcel_id": "792-751-5336",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017238Z",
+      "scraped_at": "2026-12-09T21:54:47.171266Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-44200",
+      "id": "henrico-cama-44208",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2325,11 +2325,11 @@
       "doc_number": "6747/1584",
       "parcel_id": "750-743-0459",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017082Z",
+      "scraped_at": "2026-12-09T21:54:47.171047Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-29063",
+      "id": "henrico-cama-29071",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2346,11 +2346,11 @@
       "doc_number": "6748/2077",
       "parcel_id": "774-768-9158",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017036Z",
+      "scraped_at": "2026-12-09T21:54:47.170991Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-64118",
+      "id": "henrico-cama-64126",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2367,11 +2367,11 @@
       "doc_number": "6749/1601",
       "parcel_id": "794-754-0778",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017001Z",
+      "scraped_at": "2026-12-09T21:54:47.170951Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-106485",
+      "id": "henrico-cama-106493",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2388,11 +2388,11 @@
       "doc_number": "6752/2168",
       "parcel_id": "746-777-0642",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.016850Z",
+      "scraped_at": "2026-12-09T21:54:47.170766Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-67501",
+      "id": "henrico-cama-67509",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2409,11 +2409,11 @@
       "doc_number": "6756/1198",
       "parcel_id": "798-735-4251",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.016733Z",
+      "scraped_at": "2026-12-09T21:54:47.170601Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-91268",
+      "id": "henrico-cama-91276",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2430,32 +2430,11 @@
       "doc_number": "6756/1583",
       "parcel_id": "790-754-0436",
       "val_code": "Church & Synagogue",
-      "scraped_at": "2026-12-08T19:12:55.016711Z",
+      "scraped_at": "2026-12-09T21:54:47.170589Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-17758",
-      "source": "Henrico CAMA",
-      "jurisdiction": "Henrico County",
-      "doc_type": "Henrico Distressed Sale",
-      "recorded_date": "2026-03-09",
-      "address": "5402 LONG BRIDGE RD",
-      "city": "HENRICO",
-      "state": "VA",
-      "zip": "23231",
-      "grantor": "",
-      "grantee": "",
-      "assessed_value": 470500,
-      "sale_price": 2083,
-      "sale_ratio": 0.004,
-      "doc_number": "6757/0671",
-      "parcel_id": "843-684-4497",
-      "val_code": "Res - Imprv 20 - 100 Acres",
-      "scraped_at": "2026-12-08T19:12:55.016684Z",
-      "score": 77
-    },
-    {
-      "id": "henrico-cama-86184",
+      "id": "henrico-cama-86192",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2472,11 +2451,32 @@
       "doc_number": "6757/1158",
       "parcel_id": "756-770-8804",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.016695Z",
+      "scraped_at": "2026-12-09T21:54:47.170535Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-97660",
+      "id": "henrico-cama-17766",
+      "source": "Henrico CAMA",
+      "jurisdiction": "Henrico County",
+      "doc_type": "Henrico Distressed Sale",
+      "recorded_date": "2026-03-09",
+      "address": "5402 LONG BRIDGE RD",
+      "city": "HENRICO",
+      "state": "VA",
+      "zip": "23231",
+      "grantor": "",
+      "grantee": "",
+      "assessed_value": 470500,
+      "sale_price": 2083,
+      "sale_ratio": 0.004,
+      "doc_number": "6757/0671",
+      "parcel_id": "843-684-4497",
+      "val_code": "Res - Imprv 20 - 100 Acres",
+      "scraped_at": "2026-12-09T21:54:47.170556Z",
+      "score": 77
+    },
+    {
+      "id": "henrico-cama-97668",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2493,32 +2493,11 @@
       "doc_number": "6759/0541",
       "parcel_id": "731-753-1573",
       "val_code": "Townhouse",
-      "scraped_at": "2026-12-08T19:12:55.016598Z",
+      "scraped_at": "2026-12-09T21:54:47.170414Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-92255",
-      "source": "Henrico CAMA",
-      "jurisdiction": "Henrico County",
-      "doc_type": "Henrico Distressed Sale",
-      "recorded_date": "2026-03-24",
-      "address": "1705 MICHAELS RD",
-      "city": "HENRICO",
-      "state": "VA",
-      "zip": "23229",
-      "grantor": "",
-      "grantee": "",
-      "assessed_value": 332100,
-      "sale_price": 117667,
-      "sale_ratio": 0.354,
-      "doc_number": "6762/0378",
-      "parcel_id": "758-745-2856",
-      "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.016488Z",
-      "score": 77
-    },
-    {
-      "id": "henrico-cama-88247",
+      "id": "henrico-cama-88255",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2535,11 +2514,32 @@
       "doc_number": "6762/0711",
       "parcel_id": "751-740-0556",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.016495Z",
+      "scraped_at": "2026-12-09T21:54:47.170248Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-94304",
+      "id": "henrico-cama-92263",
+      "source": "Henrico CAMA",
+      "jurisdiction": "Henrico County",
+      "doc_type": "Henrico Distressed Sale",
+      "recorded_date": "2026-03-24",
+      "address": "1705 MICHAELS RD",
+      "city": "HENRICO",
+      "state": "VA",
+      "zip": "23229",
+      "grantor": "",
+      "grantee": "",
+      "assessed_value": 332100,
+      "sale_price": 117667,
+      "sale_ratio": 0.354,
+      "doc_number": "6762/0378",
+      "parcel_id": "758-745-2856",
+      "val_code": "Res - Subd (1 Fam)",
+      "scraped_at": "2026-12-09T21:54:47.170269Z",
+      "score": 77
+    },
+    {
+      "id": "henrico-cama-94312",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2556,11 +2556,11 @@
       "doc_number": "6764/0422",
       "parcel_id": "811-721-3611",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.016406Z",
+      "scraped_at": "2026-12-09T21:54:47.170166Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-31740",
+      "id": "henrico-cama-31748",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2577,11 +2577,11 @@
       "doc_number": "6765/2148",
       "parcel_id": "769-776-4262",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.016324Z",
+      "scraped_at": "2026-12-09T21:54:47.170065Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-39135",
+      "id": "henrico-cama-39143",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2598,11 +2598,11 @@
       "doc_number": "6766/0447",
       "parcel_id": "802-726-4105",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.016287Z",
+      "scraped_at": "2026-12-09T21:54:47.170017Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-36320",
+      "id": "henrico-cama-36328",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2619,11 +2619,11 @@
       "doc_number": "6771/2328",
       "parcel_id": "855-711-2818",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.016040Z",
+      "scraped_at": "2026-12-09T21:54:47.169701Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-78108",
+      "id": "henrico-cama-78116",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2640,11 +2640,11 @@
       "doc_number": "6774/1813",
       "parcel_id": "805-723-7677",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.015907Z",
+      "scraped_at": "2026-12-09T21:54:47.169552Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-107728",
+      "id": "henrico-cama-107736",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2661,11 +2661,11 @@
       "doc_number": "6775/2138",
       "parcel_id": "741-766-7246",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.015838Z",
+      "scraped_at": "2026-12-09T21:54:47.169457Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-95720",
+      "id": "henrico-cama-95728",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2682,11 +2682,11 @@
       "doc_number": "6775/1124",
       "parcel_id": "811-682-4833",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.015845Z",
+      "scraped_at": "2026-12-09T21:54:47.169480Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-29894",
+      "id": "henrico-cama-29902",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2703,11 +2703,11 @@
       "doc_number": "6778/0144",
       "parcel_id": "799-727-4775",
       "val_code": "Vacant Residential",
-      "scraped_at": "2026-12-08T19:12:55.015691Z",
+      "scraped_at": "2026-12-09T21:54:47.169266Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-75206",
+      "id": "henrico-cama-75214",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2724,11 +2724,11 @@
       "doc_number": "6777/2337",
       "parcel_id": "746-744-8654",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.015704Z",
+      "scraped_at": "2026-12-09T21:54:47.169283Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-108168",
+      "id": "henrico-cama-108176",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2745,11 +2745,11 @@
       "doc_number": "6778/1531",
       "parcel_id": "763-775-1536",
       "val_code": "Townhouse",
-      "scraped_at": "2026-12-08T19:12:55.015661Z",
+      "scraped_at": "2026-12-09T21:54:47.169222Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-119221",
+      "id": "henrico-cama-119229",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2766,11 +2766,11 @@
       "doc_number": "6779/1806",
       "parcel_id": "782-772-2548",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.015614Z",
+      "scraped_at": "2026-12-09T21:54:47.169164Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-45276",
+      "id": "henrico-cama-45284",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2787,11 +2787,11 @@
       "doc_number": "6783/1274",
       "parcel_id": "823-725-1373",
       "val_code": "Vacant Residential",
-      "scraped_at": "2026-12-08T19:12:55.015411Z",
+      "scraped_at": "2026-12-09T21:54:47.168919Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-48283",
+      "id": "henrico-cama-48291",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2808,11 +2808,11 @@
       "doc_number": "6785/0010",
       "parcel_id": "753-749-5573",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.015348Z",
+      "scraped_at": "2026-12-09T21:54:47.168826Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-59064",
+      "id": "henrico-cama-59072",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2829,11 +2829,11 @@
       "doc_number": "6785/0550",
       "parcel_id": "755-748-0202",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.015326Z",
+      "scraped_at": "2026-12-09T21:54:47.168778Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-79327",
+      "id": "henrico-cama-79335",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2850,11 +2850,11 @@
       "doc_number": "6786/2065",
       "parcel_id": "817-712-6983",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.015254Z",
+      "scraped_at": "2026-12-09T21:54:47.168705Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-8605",
+      "id": "henrico-cama-8603",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2871,11 +2871,11 @@
       "doc_number": "6787/1277",
       "parcel_id": "730-766-3642",
       "val_code": "Condominium",
-      "scraped_at": "2026-12-08T19:12:55.015173Z",
+      "scraped_at": "2026-12-09T21:54:47.168611Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-100875",
+      "id": "henrico-cama-100883",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2892,32 +2892,11 @@
       "doc_number": "6787/1867",
       "parcel_id": "816-726-7573",
       "val_code": "Res - Imprv < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.015186Z",
+      "scraped_at": "2026-12-09T21:54:47.168632Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-112104",
-      "source": "Henrico CAMA",
-      "jurisdiction": "Henrico County",
-      "doc_type": "Henrico Distressed Sale",
-      "recorded_date": "2026-06-18",
-      "address": "17 RAINES AVE",
-      "city": "SANDSTON",
-      "state": "VA",
-      "zip": "23150",
-      "grantor": "",
-      "grantee": "",
-      "assessed_value": 239600,
-      "sale_price": 50000,
-      "sale_ratio": 0.209,
-      "doc_number": "6792/0943",
-      "parcel_id": "827-715-8410",
-      "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014908Z",
-      "score": 77
-    },
-    {
-      "id": "henrico-cama-77759",
+      "id": "henrico-cama-77767",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2934,11 +2913,32 @@
       "doc_number": "6792/1535",
       "parcel_id": "760-766-3423",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014915Z",
+      "scraped_at": "2026-12-09T21:54:47.168270Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-32425",
+      "id": "henrico-cama-112112",
+      "source": "Henrico CAMA",
+      "jurisdiction": "Henrico County",
+      "doc_type": "Henrico Distressed Sale",
+      "recorded_date": "2026-06-18",
+      "address": "17 RAINES AVE",
+      "city": "SANDSTON",
+      "state": "VA",
+      "zip": "23150",
+      "grantor": "",
+      "grantee": "",
+      "assessed_value": 239600,
+      "sale_price": 50000,
+      "sale_ratio": 0.209,
+      "doc_number": "6792/0943",
+      "parcel_id": "827-715-8410",
+      "val_code": "Res - Subd (1 Fam)",
+      "scraped_at": "2026-12-09T21:54:47.168277Z",
+      "score": 77
+    },
+    {
+      "id": "henrico-cama-32433",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2955,11 +2955,11 @@
       "doc_number": "6792/1074",
       "parcel_id": "766-765-6396",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014935Z",
+      "scraped_at": "2026-12-09T21:54:47.168301Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-33796",
+      "id": "henrico-cama-33804",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2976,11 +2976,11 @@
       "doc_number": "6792/0809",
       "parcel_id": "837-715-4707",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014941Z",
+      "scraped_at": "2026-12-09T21:54:47.168312Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-9003",
+      "id": "henrico-cama-8994",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -2997,11 +2997,11 @@
       "doc_number": "6793/1000",
       "parcel_id": "784-748-3238",
       "val_code": "Condominium",
-      "scraped_at": "2026-12-08T19:12:55.014869Z",
+      "scraped_at": "2026-12-09T21:54:47.168254Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-60885",
+      "id": "henrico-cama-60893",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3018,7 +3018,7 @@
       "doc_number": "6793/1539",
       "parcel_id": "803-729-7360",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014854Z",
+      "scraped_at": "2026-12-09T21:54:47.168192Z",
       "score": 77
     },
     {
@@ -3039,7 +3039,7 @@
       "doc_number": "6795/1804",
       "parcel_id": "769-751-3104",
       "val_code": "Vacant < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.014694Z",
+      "scraped_at": "2026-12-09T21:54:47.168018Z",
       "score": 77
     },
     {
@@ -3060,28 +3060,7 @@
       "doc_number": "6795/1768",
       "parcel_id": "787-751-5685",
       "val_code": "Vacant Residential",
-      "scraped_at": "2026-12-08T19:12:55.014699Z",
-      "score": 77
-    },
-    {
-      "id": "henrico-cama-3492",
-      "source": "Henrico CAMA",
-      "jurisdiction": "Henrico County",
-      "doc_type": "Henrico Distressed Sale",
-      "recorded_date": "2026-06-29",
-      "address": "WARWICK AVE",
-      "city": "HENRICO",
-      "state": "VA",
-      "zip": "23227",
-      "grantor": "",
-      "grantee": "",
-      "assessed_value": 8000,
-      "sale_price": 1900,
-      "sale_ratio": 0.237,
-      "doc_number": "6795/1780",
-      "parcel_id": "787-751-5599",
-      "val_code": "Vacant Residential",
-      "scraped_at": "2026-12-08T19:12:55.014707Z",
+      "scraped_at": "2026-12-09T21:54:47.168024Z",
       "score": 77
     },
     {
@@ -3102,11 +3081,32 @@
       "doc_number": "6795/1788",
       "parcel_id": "785-752-7714",
       "val_code": "Vacant Residential",
-      "scraped_at": "2026-12-08T19:12:55.014712Z",
+      "scraped_at": "2026-12-09T21:54:47.168030Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-25495",
+      "id": "henrico-cama-3492",
+      "source": "Henrico CAMA",
+      "jurisdiction": "Henrico County",
+      "doc_type": "Henrico Distressed Sale",
+      "recorded_date": "2026-06-29",
+      "address": "WARWICK AVE",
+      "city": "HENRICO",
+      "state": "VA",
+      "zip": "23227",
+      "grantor": "",
+      "grantee": "",
+      "assessed_value": 8000,
+      "sale_price": 1900,
+      "sale_ratio": 0.237,
+      "doc_number": "6795/1780",
+      "parcel_id": "787-751-5599",
+      "val_code": "Vacant Residential",
+      "scraped_at": "2026-12-09T21:54:47.168036Z",
+      "score": 77
+    },
+    {
+      "id": "henrico-cama-25503",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3123,11 +3123,11 @@
       "doc_number": "6795/1796",
       "parcel_id": "769-765-5993",
       "val_code": "Common Area (Non-HOA)",
-      "scraped_at": "2026-12-08T19:12:55.014718Z",
+      "scraped_at": "2026-12-09T21:54:47.168042Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-93054",
+      "id": "henrico-cama-93062",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3144,11 +3144,11 @@
       "doc_number": "6795/1750",
       "parcel_id": "786-751-8891",
       "val_code": "Vacant Residential",
-      "scraped_at": "2026-12-08T19:12:55.014726Z",
+      "scraped_at": "2026-12-09T21:54:47.168051Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-93056",
+      "id": "henrico-cama-93064",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3165,11 +3165,11 @@
       "doc_number": "6795/1784",
       "parcel_id": "785-751-9891",
       "val_code": "Vacant Residential",
-      "scraped_at": "2026-12-08T19:12:55.014734Z",
+      "scraped_at": "2026-12-09T21:54:47.168060Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-93060",
+      "id": "henrico-cama-93068",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3186,11 +3186,11 @@
       "doc_number": "6795/1760",
       "parcel_id": "786-751-8259",
       "val_code": "Vacant Residential",
-      "scraped_at": "2026-12-08T19:12:55.014741Z",
+      "scraped_at": "2026-12-09T21:54:47.168066Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-93064",
+      "id": "henrico-cama-93072",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3207,11 +3207,11 @@
       "doc_number": "6795/1776",
       "parcel_id": "786-751-7089",
       "val_code": "Vacant Residential",
-      "scraped_at": "2026-12-08T19:12:55.014746Z",
+      "scraped_at": "2026-12-09T21:54:47.168073Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-48563",
+      "id": "henrico-cama-48571",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3228,11 +3228,11 @@
       "doc_number": "6798/1759",
       "parcel_id": "773-739-8403",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014508Z",
+      "scraped_at": "2026-12-09T21:54:47.167783Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-78099",
+      "id": "henrico-cama-78107",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3249,11 +3249,11 @@
       "doc_number": "6799/2135",
       "parcel_id": "826-715-2655",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014444Z",
+      "scraped_at": "2026-12-09T21:54:47.167677Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-51330",
+      "id": "henrico-cama-51338",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3270,11 +3270,11 @@
       "doc_number": "6800/2077",
       "parcel_id": "793-738-2736",
       "val_code": "Res - Imprv < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.014389Z",
+      "scraped_at": "2026-12-09T21:54:47.167630Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-25936",
+      "id": "henrico-cama-25944",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3291,32 +3291,11 @@
       "doc_number": "6801/0881",
       "parcel_id": "802-735-4448",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014367Z",
+      "scraped_at": "2026-12-09T21:54:47.167597Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-76391",
-      "source": "Henrico CAMA",
-      "jurisdiction": "Henrico County",
-      "doc_type": "Henrico Distressed Sale",
-      "recorded_date": "2026-07-16",
-      "address": "6614 W DAVISTA AVE",
-      "city": "HENRICO",
-      "state": "VA",
-      "zip": "23228",
-      "grantor": "",
-      "grantee": "",
-      "assessed_value": 334900,
-      "sale_price": 150000,
-      "sale_ratio": 0.448,
-      "doc_number": "6802/0645",
-      "parcel_id": "772-746-8751",
-      "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014307Z",
-      "score": 77
-    },
-    {
-      "id": "henrico-cama-102017",
+      "id": "henrico-cama-102025",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3333,7 +3312,49 @@
       "doc_number": "6802/0702",
       "parcel_id": "809-703-0558",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014320Z",
+      "scraped_at": "2026-12-09T21:54:47.167533Z",
+      "score": 77
+    },
+    {
+      "id": "henrico-cama-76399",
+      "source": "Henrico CAMA",
+      "jurisdiction": "Henrico County",
+      "doc_type": "Henrico Distressed Sale",
+      "recorded_date": "2026-07-16",
+      "address": "6614 W DAVISTA AVE",
+      "city": "HENRICO",
+      "state": "VA",
+      "zip": "23228",
+      "grantor": "",
+      "grantee": "",
+      "assessed_value": 334900,
+      "sale_price": 150000,
+      "sale_ratio": 0.448,
+      "doc_number": "6802/0645",
+      "parcel_id": "772-746-8751",
+      "val_code": "Res - Subd (1 Fam)",
+      "scraped_at": "2026-12-09T21:54:47.167551Z",
+      "score": 77
+    },
+    {
+      "id": "henrico-cama-108954",
+      "source": "Henrico CAMA",
+      "jurisdiction": "Henrico County",
+      "doc_type": "Henrico Distressed Sale",
+      "recorded_date": "2026-07-20",
+      "address": "108 N MAPLELEAF AVE",
+      "city": "HENRICO",
+      "state": "VA",
+      "zip": "23075",
+      "grantor": "",
+      "grantee": "",
+      "assessed_value": 716100,
+      "sale_price": 185000,
+      "sale_ratio": 0.258,
+      "doc_number": "6803/0619",
+      "parcel_id": "824-724-4605",
+      "val_code": "Res - Subd (1 Fam)",
+      "scraped_at": "2026-12-09T21:54:47.167457Z",
       "score": 77
     },
     {
@@ -3354,7 +3375,7 @@
       "doc_number": "6803/0735",
       "parcel_id": "787-751-3497",
       "val_code": "Vacant Residential",
-      "scraped_at": "2026-12-08T19:12:55.014246Z",
+      "scraped_at": "2026-12-09T21:54:47.167464Z",
       "score": 77
     },
     {
@@ -3375,32 +3396,11 @@
       "doc_number": "6803/0706",
       "parcel_id": "786-751-9779",
       "val_code": "Vacant Residential",
-      "scraped_at": "2026-12-08T19:12:55.014251Z",
+      "scraped_at": "2026-12-09T21:54:47.167472Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-108946",
-      "source": "Henrico CAMA",
-      "jurisdiction": "Henrico County",
-      "doc_type": "Henrico Distressed Sale",
-      "recorded_date": "2026-07-20",
-      "address": "108 N MAPLELEAF AVE",
-      "city": "HENRICO",
-      "state": "VA",
-      "zip": "23075",
-      "grantor": "",
-      "grantee": "",
-      "assessed_value": 716100,
-      "sale_price": 185000,
-      "sale_ratio": 0.258,
-      "doc_number": "6803/0619",
-      "parcel_id": "824-724-4605",
-      "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014275Z",
-      "score": 77
-    },
-    {
-      "id": "henrico-cama-95843",
+      "id": "henrico-cama-95851",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3417,11 +3417,11 @@
       "doc_number": "6803/1519",
       "parcel_id": "800-734-0523",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014219Z",
+      "scraped_at": "2026-12-09T21:54:47.167419Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-86908",
+      "id": "henrico-cama-86916",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3438,11 +3438,11 @@
       "doc_number": "6804/1592",
       "parcel_id": "828-721-1721",
       "val_code": "Vacant < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.014143Z",
+      "scraped_at": "2026-12-09T21:54:47.167333Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-63773",
+      "id": "henrico-cama-63781",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3459,11 +3459,11 @@
       "doc_number": "6808/0339",
       "parcel_id": "811-693-8954",
       "val_code": "Res - Imprv < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.013950Z",
+      "scraped_at": "2026-12-09T21:54:47.167087Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-112077",
+      "id": "henrico-cama-112085",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3480,32 +3480,11 @@
       "doc_number": "6808/1549",
       "parcel_id": "823-724-2092",
       "val_code": "Church & Synagogue",
-      "scraped_at": "2026-12-08T19:12:55.013925Z",
+      "scraped_at": "2026-12-09T21:54:47.167055Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-107518",
-      "source": "Henrico CAMA",
-      "jurisdiction": "Henrico County",
-      "doc_type": "Henrico Distressed Sale",
-      "recorded_date": "2026-08-10",
-      "address": "7213 OAKMERE CT",
-      "city": "HENRICO",
-      "state": "VA",
-      "zip": "23231",
-      "grantor": "",
-      "grantee": "",
-      "assessed_value": 390000,
-      "sale_price": 220000,
-      "sale_ratio": 0.564,
-      "doc_number": "6810/0530",
-      "parcel_id": "822-694-9169",
-      "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013823Z",
-      "score": 77
-    },
-    {
-      "id": "henrico-cama-98650",
+      "id": "henrico-cama-98658",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3522,11 +3501,32 @@
       "doc_number": "6810/0584",
       "parcel_id": "744-754-3043",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013833Z",
+      "scraped_at": "2026-12-09T21:54:47.166942Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-26772",
+      "id": "henrico-cama-107526",
+      "source": "Henrico CAMA",
+      "jurisdiction": "Henrico County",
+      "doc_type": "Henrico Distressed Sale",
+      "recorded_date": "2026-08-10",
+      "address": "7213 OAKMERE CT",
+      "city": "HENRICO",
+      "state": "VA",
+      "zip": "23231",
+      "grantor": "",
+      "grantee": "",
+      "assessed_value": 390000,
+      "sale_price": 220000,
+      "sale_ratio": 0.564,
+      "doc_number": "6810/0530",
+      "parcel_id": "822-694-9169",
+      "val_code": "Res - Subd (1 Fam)",
+      "scraped_at": "2026-12-09T21:54:47.166960Z",
+      "score": 77
+    },
+    {
+      "id": "henrico-cama-26780",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3543,11 +3543,11 @@
       "doc_number": "6810/2117",
       "parcel_id": "742-746-6074",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013774Z",
+      "scraped_at": "2026-12-09T21:54:47.166885Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-63475",
+      "id": "henrico-cama-63483",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3564,11 +3564,11 @@
       "doc_number": "6811/2412",
       "parcel_id": "824-718-9422",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013723Z",
+      "scraped_at": "2026-12-09T21:54:47.166822Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-55885",
+      "id": "henrico-cama-55893",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3585,11 +3585,11 @@
       "doc_number": "6812/0945",
       "parcel_id": "781-745-5629",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013693Z",
+      "scraped_at": "2026-12-09T21:54:47.166773Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-106842",
+      "id": "henrico-cama-106850",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3606,11 +3606,11 @@
       "doc_number": "6813/2439",
       "parcel_id": "784-763-8617",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013609Z",
+      "scraped_at": "2026-12-09T21:54:47.166660Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-73210",
+      "id": "henrico-cama-73218",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3627,11 +3627,11 @@
       "doc_number": "6814/1645",
       "parcel_id": "802-726-4388",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013576Z",
+      "scraped_at": "2026-12-09T21:54:47.166614Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-44617",
+      "id": "henrico-cama-44625",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3648,11 +3648,11 @@
       "doc_number": "6815/1786",
       "parcel_id": "807-716-7240",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013530Z",
+      "scraped_at": "2026-12-09T21:54:47.166568Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-103712",
+      "id": "henrico-cama-103625",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3669,11 +3669,11 @@
       "doc_number": "6817/1109",
       "parcel_id": "774-744-3490",
       "val_code": "Condominium",
-      "scraped_at": "2026-12-08T19:12:55.013405Z",
+      "scraped_at": "2026-12-09T21:54:47.166431Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-19544",
+      "id": "henrico-cama-19552",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3690,11 +3690,11 @@
       "doc_number": "6818/0578",
       "parcel_id": "801-730-2609",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013355Z",
+      "scraped_at": "2026-12-09T21:54:47.166337Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-111529",
+      "id": "henrico-cama-111537",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3711,11 +3711,11 @@
       "doc_number": "6819/0175",
       "parcel_id": "817-680-8152",
       "val_code": "Vacant Residential",
-      "scraped_at": "2026-12-08T19:12:55.013276Z",
+      "scraped_at": "2026-12-09T21:54:47.166258Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-103463",
+      "id": "henrico-cama-103386",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3732,11 +3732,11 @@
       "doc_number": "6820/1789",
       "parcel_id": "772-735-5697",
       "val_code": "Condominium",
-      "scraped_at": "2026-12-08T19:12:55.013175Z",
+      "scraped_at": "2026-12-09T21:54:47.166129Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-90408",
+      "id": "henrico-cama-90416",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3753,11 +3753,11 @@
       "doc_number": "6822/0723",
       "parcel_id": "828-714-3018",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013070Z",
+      "scraped_at": "2026-12-09T21:54:47.165979Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-29966",
+      "id": "henrico-cama-29974",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3774,11 +3774,11 @@
       "doc_number": "6822/2085",
       "parcel_id": "823-724-0076",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013028Z",
+      "scraped_at": "2026-12-09T21:54:47.165927Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-42626",
+      "id": "henrico-cama-42634",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3795,11 +3795,11 @@
       "doc_number": "6822/1800",
       "parcel_id": "789-756-5910",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013038Z",
+      "scraped_at": "2026-12-09T21:54:47.165937Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-82116",
+      "id": "henrico-cama-82124",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3816,11 +3816,11 @@
       "doc_number": "6823/2140",
       "parcel_id": "742-742-2147",
       "val_code": "Vacant Residential",
-      "scraped_at": "2026-12-08T19:12:55.012956Z",
+      "scraped_at": "2026-12-09T21:54:47.165855Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-45777",
+      "id": "henrico-cama-45785",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3837,32 +3837,11 @@
       "doc_number": "6824/2039",
       "parcel_id": "823-725-6178",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012912Z",
+      "scraped_at": "2026-12-09T21:54:47.165785Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-21923",
-      "source": "Henrico CAMA",
-      "jurisdiction": "Henrico County",
-      "doc_type": "Henrico Distressed Sale",
-      "recorded_date": "2026-09-28",
-      "address": "3103 GLENOA RD",
-      "city": "HENRICO",
-      "state": "VA",
-      "zip": "23223",
-      "grantor": "",
-      "grantee": "",
-      "assessed_value": 180800,
-      "sale_price": 70000,
-      "sale_ratio": 0.387,
-      "doc_number": "6825/0525",
-      "parcel_id": "805-733-5902",
-      "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012857Z",
-      "score": 77
-    },
-    {
-      "id": "henrico-cama-79590",
+      "id": "henrico-cama-79598",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3879,11 +3858,32 @@
       "doc_number": "6825/0561",
       "parcel_id": "744-753-2331",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012880Z",
+      "scraped_at": "2026-12-09T21:54:47.165703Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-95145",
+      "id": "henrico-cama-21931",
+      "source": "Henrico CAMA",
+      "jurisdiction": "Henrico County",
+      "doc_type": "Henrico Distressed Sale",
+      "recorded_date": "2026-09-28",
+      "address": "3103 GLENOA RD",
+      "city": "HENRICO",
+      "state": "VA",
+      "zip": "23223",
+      "grantor": "",
+      "grantee": "",
+      "assessed_value": 180800,
+      "sale_price": 70000,
+      "sale_ratio": 0.387,
+      "doc_number": "6825/0525",
+      "parcel_id": "805-733-5902",
+      "val_code": "Res - Subd (1 Fam)",
+      "scraped_at": "2026-12-09T21:54:47.165724Z",
+      "score": 77
+    },
+    {
+      "id": "henrico-cama-95153",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3900,11 +3900,11 @@
       "doc_number": "6826/0496",
       "parcel_id": "778-749-2443",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012806Z",
+      "scraped_at": "2026-12-09T21:54:47.165659Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-80612",
+      "id": "henrico-cama-80620",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3921,11 +3921,11 @@
       "doc_number": "6826/1660",
       "parcel_id": "771-747-0049",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012779Z",
+      "scraped_at": "2026-12-09T21:54:47.165627Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-85640",
+      "id": "henrico-cama-85648",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3942,11 +3942,11 @@
       "doc_number": "6827/1614",
       "parcel_id": "781-745-0877",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012715Z",
+      "scraped_at": "2026-12-09T21:54:47.165528Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-94757",
+      "id": "henrico-cama-94765",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3963,11 +3963,11 @@
       "doc_number": "6829/1305",
       "parcel_id": "766-752-9595",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012598Z",
+      "scraped_at": "2026-12-09T21:54:47.165334Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-19044",
+      "id": "henrico-cama-19052",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -3984,11 +3984,11 @@
       "doc_number": "6830/0490",
       "parcel_id": "820-726-7050",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012550Z",
+      "scraped_at": "2026-12-09T21:54:47.165280Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-68804",
+      "id": "henrico-cama-68812",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4005,11 +4005,32 @@
       "doc_number": "6830/1392",
       "parcel_id": "820-724-0302",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012517Z",
+      "scraped_at": "2026-12-09T21:54:47.165259Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-25957",
+      "id": "henrico-cama-70297",
+      "source": "Henrico CAMA",
+      "jurisdiction": "Henrico County",
+      "doc_type": "Henrico Distressed Sale",
+      "recorded_date": "2026-10-20",
+      "address": "7710 ANOKA RD",
+      "city": "HENRICO",
+      "state": "VA",
+      "zip": "23229",
+      "grantor": "",
+      "grantee": "",
+      "assessed_value": 457100,
+      "sale_price": 250000,
+      "sale_ratio": 0.547,
+      "doc_number": "6831/1188",
+      "parcel_id": "759-748-9611",
+      "val_code": "Res - Subd (1 Fam)",
+      "scraped_at": "2026-12-09T21:54:47.165191Z",
+      "score": 77
+    },
+    {
+      "id": "henrico-cama-25965",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4026,11 +4047,11 @@
       "doc_number": "6831/2078",
       "parcel_id": "818-722-4270",
       "val_code": "Townhouse",
-      "scraped_at": "2026-12-08T19:12:55.012430Z",
+      "scraped_at": "2026-12-09T21:54:47.165121Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-80343",
+      "id": "henrico-cama-80351",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4047,11 +4068,11 @@
       "doc_number": "6831/2066",
       "parcel_id": "779-749-9588",
       "val_code": "Res - Imprv < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.012448Z",
+      "scraped_at": "2026-12-09T21:54:47.165137Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-72847",
+      "id": "henrico-cama-72855",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4068,11 +4089,11 @@
       "doc_number": "6831/2381",
       "parcel_id": "802-737-0386",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012453Z",
+      "scraped_at": "2026-12-09T21:54:47.165145Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-78117",
+      "id": "henrico-cama-78125",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4089,11 +4110,11 @@
       "doc_number": "6832/1874",
       "parcel_id": "760-759-4296",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012389Z",
+      "scraped_at": "2026-12-09T21:54:47.165052Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-101214",
+      "id": "henrico-cama-101222",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4110,11 +4131,11 @@
       "doc_number": "6832/1358",
       "parcel_id": "786-762-0762",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012395Z",
+      "scraped_at": "2026-12-09T21:54:47.165060Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-73654",
+      "id": "henrico-cama-73662",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4131,11 +4152,11 @@
       "doc_number": "6833/1080",
       "parcel_id": "776-748-1963",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012339Z",
+      "scraped_at": "2026-12-09T21:54:47.165003Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-19220",
+      "id": "henrico-cama-19228",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4152,11 +4173,11 @@
       "doc_number": "6836/1134",
       "parcel_id": "812-722-1683",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012175Z",
+      "scraped_at": "2026-12-09T21:54:47.164786Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-59450",
+      "id": "henrico-cama-59458",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4173,11 +4194,11 @@
       "doc_number": "6837/0316",
       "parcel_id": "803-693-0543",
       "val_code": "Res - Imprv < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.012139Z",
+      "scraped_at": "2026-12-09T21:54:47.164733Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-49985",
+      "id": "henrico-cama-49993",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4194,7 +4215,7 @@
       "doc_number": "6837/0827",
       "parcel_id": "765-770-1676",
       "val_code": "Res - Imprv < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.012089Z",
+      "scraped_at": "2026-12-09T21:54:47.164671Z",
       "score": 77
     },
     {
@@ -4215,11 +4236,11 @@
       "doc_number": "6837/0827",
       "parcel_id": "765-770-0372",
       "val_code": "Vacant < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.012101Z",
+      "scraped_at": "2026-12-09T21:54:47.164681Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-46574",
+      "id": "henrico-cama-46582",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4236,11 +4257,11 @@
       "doc_number": "6838/0559",
       "parcel_id": "826-724-1234",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012058Z",
+      "scraped_at": "2026-12-09T21:54:47.164624Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-2873",
+      "id": "henrico-cama-2877",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4257,11 +4278,11 @@
       "doc_number": "6840/0270",
       "parcel_id": "781-756-5960",
       "val_code": "Condominium",
-      "scraped_at": "2026-12-08T19:12:55.011922Z",
+      "scraped_at": "2026-12-09T21:54:47.164467Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-99751",
+      "id": "henrico-cama-99759",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4278,11 +4299,11 @@
       "doc_number": "6842/1836",
       "parcel_id": "765-750-0518",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.011781Z",
+      "scraped_at": "2026-12-09T21:54:47.164241Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-31807",
+      "id": "henrico-cama-31815",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4299,11 +4320,53 @@
       "doc_number": "6843/0257",
       "parcel_id": "809-722-5522",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.011726Z",
+      "scraped_at": "2026-12-09T21:54:47.164200Z",
       "score": 77
     },
     {
-      "id": "henrico-cama-18275",
+      "id": "henrico-cama-40534",
+      "source": "Henrico CAMA",
+      "jurisdiction": "Henrico County",
+      "doc_type": "Henrico Distressed Sale",
+      "recorded_date": "2026-12-07",
+      "address": "5302 ANTIGO RD",
+      "city": "HENRICO",
+      "state": "VA",
+      "zip": "23223",
+      "grantor": "",
+      "grantee": "",
+      "assessed_value": 278100,
+      "sale_price": 165700,
+      "sale_ratio": 0.596,
+      "doc_number": "6844/0314",
+      "parcel_id": "814-722-8768",
+      "val_code": "Res - Subd (1 Fam)",
+      "scraped_at": "2026-12-09T21:54:47.164112Z",
+      "score": 77
+    },
+    {
+      "id": "henrico-cama-23636",
+      "source": "Henrico CAMA",
+      "jurisdiction": "Henrico County",
+      "doc_type": "Henrico Distressed Sale",
+      "recorded_date": "2026-12-07",
+      "address": "1903 BRANDONVIEW AVE",
+      "city": "HENRICO",
+      "state": "VA",
+      "zip": "23231",
+      "grantor": "",
+      "grantee": "",
+      "assessed_value": 132500,
+      "sale_price": 67000,
+      "sale_ratio": 0.506,
+      "doc_number": "6844/0655",
+      "parcel_id": "805-711-2399",
+      "val_code": "Res - Subd (1 Fam)",
+      "scraped_at": "2026-12-09T21:54:47.164141Z",
+      "score": 77
+    },
+    {
+      "id": "henrico-cama-18283",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4320,11 +4383,11 @@
       "doc_number": "6733/2156",
       "parcel_id": "750-744-1163",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017654Z",
+      "scraped_at": "2026-12-09T21:54:47.171794Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-54635",
+      "id": "henrico-cama-54643",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4341,11 +4404,11 @@
       "doc_number": "6735/0699",
       "parcel_id": "777-751-4839",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017585Z",
+      "scraped_at": "2026-12-09T21:54:47.171714Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-113036",
+      "id": "henrico-cama-113044",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4362,11 +4425,11 @@
       "doc_number": "6735/0578",
       "parcel_id": "752-756-3770",
       "val_code": "Office - Medical",
-      "scraped_at": "2026-12-08T19:12:55.017614Z",
+      "scraped_at": "2026-12-09T21:54:47.171733Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-38881",
+      "id": "henrico-cama-38889",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4383,11 +4446,11 @@
       "doc_number": "6737/0760",
       "parcel_id": "770-763-8374",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017483Z",
+      "scraped_at": "2026-12-09T21:54:47.171626Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-39190",
+      "id": "henrico-cama-39198",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4404,11 +4467,11 @@
       "doc_number": "6739/1033",
       "parcel_id": "761-753-4548",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017406Z",
+      "scraped_at": "2026-12-09T21:54:47.171487Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-40340",
+      "id": "henrico-cama-40348",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4425,32 +4488,11 @@
       "doc_number": "6741/1447",
       "parcel_id": "819-727-9658",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017304Z",
+      "scraped_at": "2026-12-09T21:54:47.171335Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-74217",
-      "source": "Henrico CAMA",
-      "jurisdiction": "Henrico County",
-      "doc_type": "Henrico Distressed Sale",
-      "recorded_date": "2026-01-23",
-      "address": "4902 GREENLEIGH RD",
-      "city": "HENRICO",
-      "state": "VA",
-      "zip": "23223",
-      "grantor": "",
-      "grantee": "",
-      "assessed_value": 260600,
-      "sale_price": 160000,
-      "sale_ratio": 0.614,
-      "doc_number": "6743/1324",
-      "parcel_id": "811-722-9127",
-      "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017246Z",
-      "score": 73
-    },
-    {
-      "id": "henrico-cama-43433",
+      "id": "henrico-cama-43441",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4467,11 +4509,32 @@
       "doc_number": "6743/1141",
       "parcel_id": "827-718-0215",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017251Z",
+      "scraped_at": "2026-12-09T21:54:47.171236Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-84010",
+      "id": "henrico-cama-74225",
+      "source": "Henrico CAMA",
+      "jurisdiction": "Henrico County",
+      "doc_type": "Henrico Distressed Sale",
+      "recorded_date": "2026-01-23",
+      "address": "4902 GREENLEIGH RD",
+      "city": "HENRICO",
+      "state": "VA",
+      "zip": "23223",
+      "grantor": "",
+      "grantee": "",
+      "assessed_value": 260600,
+      "sale_price": 160000,
+      "sale_ratio": 0.614,
+      "doc_number": "6743/1324",
+      "parcel_id": "811-722-9127",
+      "val_code": "Res - Subd (1 Fam)",
+      "scraped_at": "2026-12-09T21:54:47.171251Z",
+      "score": 73
+    },
+    {
+      "id": "henrico-cama-84018",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4488,11 +4551,11 @@
       "doc_number": "6744/0740",
       "parcel_id": "833-714-1609",
       "val_code": "Res - Imprv < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.017209Z",
+      "scraped_at": "2026-12-09T21:54:47.171215Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-26558",
+      "id": "henrico-cama-26566",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4509,7 +4572,7 @@
       "doc_number": "6745/1864",
       "parcel_id": "781-758-5762",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017147Z",
+      "scraped_at": "2026-12-09T21:54:47.171141Z",
       "score": 73
     },
     {
@@ -4530,11 +4593,11 @@
       "doc_number": "6746/1145",
       "parcel_id": "797-713-2150",
       "val_code": "Marinas",
-      "scraped_at": "2026-12-08T19:12:55.017130Z",
+      "scraped_at": "2026-12-09T21:54:47.171094Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-67487",
+      "id": "henrico-cama-67495",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4551,11 +4614,11 @@
       "doc_number": "6749/1662",
       "parcel_id": "773-758-3033",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.016979Z",
+      "scraped_at": "2026-12-09T21:54:47.170933Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-27393",
+      "id": "henrico-cama-27401",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4572,11 +4635,11 @@
       "doc_number": "6757/2019",
       "parcel_id": "774-753-8590",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.016670Z",
+      "scraped_at": "2026-12-09T21:54:47.170512Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-32004",
+      "id": "henrico-cama-32012",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4593,11 +4656,11 @@
       "doc_number": "6758/2144",
       "parcel_id": "823-704-0818",
       "val_code": "Res - Imprv < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.016641Z",
+      "scraped_at": "2026-12-09T21:54:47.170465Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-59630",
+      "id": "henrico-cama-59638",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4614,11 +4677,11 @@
       "doc_number": "6763/0660",
       "parcel_id": "782-762-4628",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.016443Z",
+      "scraped_at": "2026-12-09T21:54:47.170210Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-77353",
+      "id": "henrico-cama-77361",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4635,11 +4698,11 @@
       "doc_number": "6767/0067",
       "parcel_id": "776-761-3798",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.016257Z",
+      "scraped_at": "2026-12-09T21:54:47.169980Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-40323",
+      "id": "henrico-cama-40331",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4656,11 +4719,11 @@
       "doc_number": "6770/0728",
       "parcel_id": "804-716-3648",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.016115Z",
+      "scraped_at": "2026-12-09T21:54:47.169798Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-34423",
+      "id": "henrico-cama-34431",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4677,11 +4740,11 @@
       "doc_number": "6774/0440",
       "parcel_id": "804-703-3245",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.015935Z",
+      "scraped_at": "2026-12-09T21:54:47.169583Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-29100",
+      "id": "henrico-cama-29108",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4698,11 +4761,11 @@
       "doc_number": "6775/1100",
       "parcel_id": "828-717-9748",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.015816Z",
+      "scraped_at": "2026-12-09T21:54:47.169439Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-88993",
+      "id": "henrico-cama-89001",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4719,11 +4782,11 @@
       "doc_number": "6777/1919",
       "parcel_id": "804-703-3269",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.015715Z",
+      "scraped_at": "2026-12-09T21:54:47.169297Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-69788",
+      "id": "henrico-cama-69796",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4740,11 +4803,11 @@
       "doc_number": "6781/0470",
       "parcel_id": "807-714-3209",
       "val_code": "Res - Imprv < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.015540Z",
+      "scraped_at": "2026-12-09T21:54:47.169094Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-23098",
+      "id": "henrico-cama-23106",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4761,11 +4824,11 @@
       "doc_number": "6785/0464",
       "parcel_id": "786-753-9643",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.015316Z",
+      "scraped_at": "2026-12-09T21:54:47.168820Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-35800",
+      "id": "henrico-cama-35808",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4782,11 +4845,11 @@
       "doc_number": "6786/0697",
       "parcel_id": "825-723-0093",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.015287Z",
+      "scraped_at": "2026-12-09T21:54:47.168739Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-4041",
+      "id": "henrico-cama-4197",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4803,11 +4866,11 @@
       "doc_number": "6786/1585",
       "parcel_id": "747-746-3559",
       "val_code": "Condominium",
-      "scraped_at": "2026-12-08T19:12:55.015232Z",
+      "scraped_at": "2026-12-09T21:54:47.168682Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-17564",
+      "id": "henrico-cama-17572",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4824,11 +4887,11 @@
       "doc_number": "6787/1999",
       "parcel_id": "777-749-5571",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.015161Z",
+      "scraped_at": "2026-12-09T21:54:47.168595Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-91037",
+      "id": "henrico-cama-91045",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4845,11 +4908,11 @@
       "doc_number": "6789/1286",
       "parcel_id": "774-773-7771",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.015076Z",
+      "scraped_at": "2026-12-09T21:54:47.168488Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-89723",
+      "id": "henrico-cama-89731",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4866,11 +4929,11 @@
       "doc_number": "6793/1078",
       "parcel_id": "771-775-5600",
       "val_code": "Res - Imprv < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.014886Z",
+      "scraped_at": "2026-12-09T21:54:47.168232Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-111998",
+      "id": "henrico-cama-112006",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4887,32 +4950,11 @@
       "doc_number": "6794/0608",
       "parcel_id": "773-762-5881",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014818Z",
+      "scraped_at": "2026-12-09T21:54:47.168164Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-22963",
-      "source": "Henrico CAMA",
-      "jurisdiction": "Henrico County",
-      "doc_type": "Henrico Distressed Sale",
-      "recorded_date": "2026-07-02",
-      "address": "9317 GILDENFIELD CT",
-      "city": "HENRICO",
-      "state": "VA",
-      "zip": "23294",
-      "grantor": "",
-      "grantee": "",
-      "assessed_value": 272800,
-      "sale_price": 180000,
-      "sale_ratio": 0.66,
-      "doc_number": "6797/2074",
-      "parcel_id": "756-761-9809",
-      "val_code": "Townhouse",
-      "scraped_at": "2026-12-08T19:12:55.014575Z",
-      "score": 73
-    },
-    {
-      "id": "henrico-cama-83527",
+      "id": "henrico-cama-83535",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4929,11 +4971,32 @@
       "doc_number": "6797/2078",
       "parcel_id": "750-748-6277",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014581Z",
+      "scraped_at": "2026-12-09T21:54:47.167828Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-83159",
+      "id": "henrico-cama-22971",
+      "source": "Henrico CAMA",
+      "jurisdiction": "Henrico County",
+      "doc_type": "Henrico Distressed Sale",
+      "recorded_date": "2026-07-02",
+      "address": "9317 GILDENFIELD CT",
+      "city": "HENRICO",
+      "state": "VA",
+      "zip": "23294",
+      "grantor": "",
+      "grantee": "",
+      "assessed_value": 272800,
+      "sale_price": 180000,
+      "sale_ratio": 0.66,
+      "doc_number": "6797/2074",
+      "parcel_id": "756-761-9809",
+      "val_code": "Townhouse",
+      "scraped_at": "2026-12-09T21:54:47.167863Z",
+      "score": 73
+    },
+    {
+      "id": "henrico-cama-83167",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4950,11 +5013,11 @@
       "doc_number": "6798/1903",
       "parcel_id": "805-733-2374",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014515Z",
+      "scraped_at": "2026-12-09T21:54:47.167763Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-37057",
+      "id": "henrico-cama-37065",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4971,11 +5034,11 @@
       "doc_number": "6800/2057",
       "parcel_id": "828-694-2250",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014379Z",
+      "scraped_at": "2026-12-09T21:54:47.167638Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-28536",
+      "id": "henrico-cama-28544",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -4992,11 +5055,11 @@
       "doc_number": "6804/0338",
       "parcel_id": "793-755-2075",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014184Z",
+      "scraped_at": "2026-12-09T21:54:47.167382Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-46318",
+      "id": "henrico-cama-46326",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5013,11 +5076,11 @@
       "doc_number": "6805/0504",
       "parcel_id": "827-715-6858",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014114Z",
+      "scraped_at": "2026-12-09T21:54:47.167282Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-70287",
+      "id": "henrico-cama-70295",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5034,11 +5097,11 @@
       "doc_number": "6806/2104",
       "parcel_id": "817-712-4893",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014021Z",
+      "scraped_at": "2026-12-09T21:54:47.167177Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-3878",
+      "id": "henrico-cama-3909",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5055,11 +5118,11 @@
       "doc_number": "6807/2467",
       "parcel_id": "747-746-3559",
       "val_code": "Condominium",
-      "scraped_at": "2026-12-08T19:12:55.013973Z",
+      "scraped_at": "2026-12-09T21:54:47.167099Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-76472",
+      "id": "henrico-cama-76480",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5076,11 +5139,11 @@
       "doc_number": "6810/1428",
       "parcel_id": "812-722-5968",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013810Z",
+      "scraped_at": "2026-12-09T21:54:47.166933Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-58733",
+      "id": "henrico-cama-58741",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5097,11 +5160,11 @@
       "doc_number": "6811/0390",
       "parcel_id": "771-760-0607",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013787Z",
+      "scraped_at": "2026-12-09T21:54:47.166893Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-19887",
+      "id": "henrico-cama-19895",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5118,32 +5181,11 @@
       "doc_number": "6811/1626",
       "parcel_id": "815-732-4892",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013758Z",
+      "scraped_at": "2026-12-09T21:54:47.166846Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-28470",
-      "source": "Henrico CAMA",
-      "jurisdiction": "Henrico County",
-      "doc_type": "Henrico Distressed Sale",
-      "recorded_date": "2026-08-18",
-      "address": "213 S HOLLY AVE",
-      "city": "HENRICO",
-      "state": "VA",
-      "zip": "23075",
-      "grantor": "",
-      "grantee": "",
-      "assessed_value": 249700,
-      "sale_price": 160000,
-      "sale_ratio": 0.641,
-      "doc_number": "6812/2093",
-      "parcel_id": "821-723-4114",
-      "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013659Z",
-      "score": 73
-    },
-    {
-      "id": "henrico-cama-85686",
+      "id": "henrico-cama-85694",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5160,11 +5202,32 @@
       "doc_number": "6813/0127",
       "parcel_id": "824-722-6474",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013665Z",
+      "scraped_at": "2026-12-09T21:54:47.166727Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-52667",
+      "id": "henrico-cama-28478",
+      "source": "Henrico CAMA",
+      "jurisdiction": "Henrico County",
+      "doc_type": "Henrico Distressed Sale",
+      "recorded_date": "2026-08-18",
+      "address": "213 S HOLLY AVE",
+      "city": "HENRICO",
+      "state": "VA",
+      "zip": "23075",
+      "grantor": "",
+      "grantee": "",
+      "assessed_value": 249700,
+      "sale_price": 160000,
+      "sale_ratio": 0.641,
+      "doc_number": "6812/2093",
+      "parcel_id": "821-723-4114",
+      "val_code": "Res - Subd (1 Fam)",
+      "scraped_at": "2026-12-09T21:54:47.166743Z",
+      "score": 73
+    },
+    {
+      "id": "henrico-cama-52675",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5181,11 +5244,11 @@
       "doc_number": "6812/1703",
       "parcel_id": "795-742-1048",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013680Z",
+      "scraped_at": "2026-12-09T21:54:47.166749Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-52696",
+      "id": "henrico-cama-52704",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5202,11 +5265,11 @@
       "doc_number": "6814/0325",
       "parcel_id": "822-723-2812",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013587Z",
+      "scraped_at": "2026-12-09T21:54:47.166651Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-46151",
+      "id": "henrico-cama-46159",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5223,11 +5286,11 @@
       "doc_number": "6814/1226",
       "parcel_id": "856-697-7389",
       "val_code": "Res - Imprv < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.013564Z",
+      "scraped_at": "2026-12-09T21:54:47.166630Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-51045",
+      "id": "henrico-cama-51053",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5244,11 +5307,11 @@
       "doc_number": "6816/0457",
       "parcel_id": "804-730-9070",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013489Z",
+      "scraped_at": "2026-12-09T21:54:47.166504Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-24744",
+      "id": "henrico-cama-24752",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5265,11 +5328,11 @@
       "doc_number": "6816/1919",
       "parcel_id": "755-767-3131",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013431Z",
+      "scraped_at": "2026-12-09T21:54:47.166471Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-60085",
+      "id": "henrico-cama-60093",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5286,11 +5349,11 @@
       "doc_number": "6816/1429",
       "parcel_id": "809-715-5316",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013438Z",
+      "scraped_at": "2026-12-09T21:54:47.166481Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-28072",
+      "id": "henrico-cama-28080",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5307,11 +5370,11 @@
       "doc_number": "6817/2293",
       "parcel_id": "805-703-0339",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013383Z",
+      "scraped_at": "2026-12-09T21:54:47.166387Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-33149",
+      "id": "henrico-cama-33157",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5328,11 +5391,11 @@
       "doc_number": "6818/0625",
       "parcel_id": "826-719-1787",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013342Z",
+      "scraped_at": "2026-12-09T21:54:47.166326Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-88797",
+      "id": "henrico-cama-88805",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5349,11 +5412,11 @@
       "doc_number": "6818/1543",
       "parcel_id": "814-727-1032",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013322Z",
+      "scraped_at": "2026-12-09T21:54:47.166287Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-84776",
+      "id": "henrico-cama-84784",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5370,11 +5433,11 @@
       "doc_number": "6820/0484",
       "parcel_id": "854-708-8481",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013218Z",
+      "scraped_at": "2026-12-09T21:54:47.166151Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-26720",
+      "id": "henrico-cama-26728",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5391,11 +5454,11 @@
       "doc_number": "6821/0771",
       "parcel_id": "824-724-1573",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013140Z",
+      "scraped_at": "2026-12-09T21:54:47.166059Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-32100",
+      "id": "henrico-cama-32108",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5412,11 +5475,11 @@
       "doc_number": "6821/2485",
       "parcel_id": "783-744-1338",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013083Z",
+      "scraped_at": "2026-12-09T21:54:47.165997Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-59285",
+      "id": "henrico-cama-59293",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5433,11 +5496,11 @@
       "doc_number": "6826/1863",
       "parcel_id": "823-724-6517",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012768Z",
+      "scraped_at": "2026-12-09T21:54:47.165616Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-21389",
+      "id": "henrico-cama-21397",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5451,14 +5514,14 @@
       "assessed_value": 390800,
       "sale_price": 261200,
       "sale_ratio": 0.668,
-      "doc_number": "6827/0496",
+      "doc_number": "6827/0495",
       "parcel_id": "761-758-1801",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012743Z",
+      "scraped_at": "2026-12-09T21:54:47.165545Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-94396",
+      "id": "henrico-cama-94404",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5475,11 +5538,11 @@
       "doc_number": "6827/0778",
       "parcel_id": "824-725-5024",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012754Z",
+      "scraped_at": "2026-12-09T21:54:47.165579Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-23917",
+      "id": "henrico-cama-23925",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5496,11 +5559,11 @@
       "doc_number": "6828/0246",
       "parcel_id": "829-715-4593",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012700Z",
+      "scraped_at": "2026-12-09T21:54:47.165499Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-18428",
+      "id": "henrico-cama-18436",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5517,11 +5580,11 @@
       "doc_number": "6829/0404",
       "parcel_id": "752-750-8466",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012623Z",
+      "scraped_at": "2026-12-09T21:54:47.165390Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-36850",
+      "id": "henrico-cama-36858",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5538,11 +5601,11 @@
       "doc_number": "6830/1028",
       "parcel_id": "806-710-0371",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012544Z",
+      "scraped_at": "2026-12-09T21:54:47.165292Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-70536",
+      "id": "henrico-cama-70544",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5559,11 +5622,11 @@
       "doc_number": "6830/2472",
       "parcel_id": "819-725-9655",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012499Z",
+      "scraped_at": "2026-12-09T21:54:47.165204Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-3941",
+      "id": "henrico-cama-4048",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5580,11 +5643,11 @@
       "doc_number": "6831/1420",
       "parcel_id": "747-746-3559",
       "val_code": "Condominium",
-      "scraped_at": "2026-12-08T19:12:55.012466Z",
+      "scraped_at": "2026-12-09T21:54:47.165166Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-2930",
+      "id": "henrico-cama-2919",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5601,11 +5664,11 @@
       "doc_number": "6831/1443",
       "parcel_id": "781-756-5960",
       "val_code": "Condominium",
-      "scraped_at": "2026-12-08T19:12:55.012471Z",
+      "scraped_at": "2026-12-09T21:54:47.165174Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-24756",
+      "id": "henrico-cama-24764",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5622,11 +5685,11 @@
       "doc_number": "6832/0896",
       "parcel_id": "760-763-8812",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012412Z",
+      "scraped_at": "2026-12-09T21:54:47.165090Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-22478",
+      "id": "henrico-cama-22486",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5643,11 +5706,11 @@
       "doc_number": "6835/0165",
       "parcel_id": "806-732-7974",
       "val_code": "Townhouse",
-      "scraped_at": "2026-12-08T19:12:55.012243Z",
+      "scraped_at": "2026-12-09T21:54:47.164865Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-77946",
+      "id": "henrico-cama-77954",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5664,11 +5727,11 @@
       "doc_number": "6837/0662",
       "parcel_id": "803-692-6293",
       "val_code": "Res - Imprv < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.012129Z",
+      "scraped_at": "2026-12-09T21:54:47.164717Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-43165",
+      "id": "henrico-cama-43173",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5685,11 +5748,11 @@
       "doc_number": "6837/1027",
       "parcel_id": "814-721-6598",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012083Z",
+      "scraped_at": "2026-12-09T21:54:47.164661Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-46034",
+      "id": "henrico-cama-46042",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5706,11 +5769,11 @@
       "doc_number": "6839/1747",
       "parcel_id": "834-719-8831",
       "val_code": "Res - Imprv < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.011971Z",
+      "scraped_at": "2026-12-09T21:54:47.164514Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-53855",
+      "id": "henrico-cama-53863",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5727,11 +5790,11 @@
       "doc_number": "6840/0482",
       "parcel_id": "811-730-2725",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.011916Z",
+      "scraped_at": "2026-12-09T21:54:47.164452Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-68694",
+      "id": "henrico-cama-68702",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5748,11 +5811,11 @@
       "doc_number": "6840/0520",
       "parcel_id": "751-743-5786",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.011941Z",
+      "scraped_at": "2026-12-09T21:54:47.164484Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-50164",
+      "id": "henrico-cama-50172",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5769,11 +5832,11 @@
       "doc_number": "6840/1118",
       "parcel_id": "782-762-7838",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.011903Z",
+      "scraped_at": "2026-12-09T21:54:47.164425Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-62458",
+      "id": "henrico-cama-62466",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5790,11 +5853,11 @@
       "doc_number": "6840/1613",
       "parcel_id": "805-709-6034",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.011908Z",
+      "scraped_at": "2026-12-09T21:54:47.164441Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-81116",
+      "id": "henrico-cama-81124",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5811,32 +5874,11 @@
       "doc_number": "6841/1090",
       "parcel_id": "773-773-9729",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.011863Z",
+      "scraped_at": "2026-12-09T21:54:47.164365Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-83593",
-      "source": "Henrico CAMA",
-      "jurisdiction": "Henrico County",
-      "doc_type": "Henrico Distressed Sale",
-      "recorded_date": "2026-11-30",
-      "address": "2511 BROMBY ST",
-      "city": "HENRICO",
-      "state": "VA",
-      "zip": "23231",
-      "grantor": "",
-      "grantee": "",
-      "assessed_value": 369300,
-      "sale_price": 235000,
-      "sale_ratio": 0.636,
-      "doc_number": "6841/1903",
-      "parcel_id": "807-715-3558",
-      "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.011809Z",
-      "score": 73
-    },
-    {
-      "id": "henrico-cama-89513",
+      "id": "henrico-cama-89521",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5853,11 +5895,32 @@
       "doc_number": "6842/0400",
       "parcel_id": "812-715-6227",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.011817Z",
+      "scraped_at": "2026-12-09T21:54:47.164285Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-88921",
+      "id": "henrico-cama-83601",
+      "source": "Henrico CAMA",
+      "jurisdiction": "Henrico County",
+      "doc_type": "Henrico Distressed Sale",
+      "recorded_date": "2026-11-30",
+      "address": "2511 BROMBY ST",
+      "city": "HENRICO",
+      "state": "VA",
+      "zip": "23231",
+      "grantor": "",
+      "grantee": "",
+      "assessed_value": 369300,
+      "sale_price": 235000,
+      "sale_ratio": 0.636,
+      "doc_number": "6841/1903",
+      "parcel_id": "807-715-3558",
+      "val_code": "Res - Subd (1 Fam)",
+      "scraped_at": "2026-12-09T21:54:47.164293Z",
+      "score": 73
+    },
+    {
+      "id": "henrico-cama-88929",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5874,11 +5937,32 @@
       "doc_number": "6842/1693",
       "parcel_id": "759-754-6155",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.011755Z",
+      "scraped_at": "2026-12-09T21:54:47.164233Z",
       "score": 73
     },
     {
-      "id": "henrico-cama-95084",
+      "id": "henrico-cama-120554",
+      "source": "Henrico CAMA",
+      "jurisdiction": "Henrico County",
+      "doc_type": "Henrico Distressed Sale",
+      "recorded_date": "2026-12-03",
+      "address": "5528 WENRICH DR",
+      "city": "HENRICO",
+      "state": "VA",
+      "zip": "23227",
+      "grantor": "",
+      "grantee": "",
+      "assessed_value": 341600,
+      "sale_price": 227867,
+      "sale_ratio": 0.667,
+      "doc_number": "6843/1273",
+      "parcel_id": "783-747-8818",
+      "val_code": "Townhouse",
+      "scraped_at": "2026-12-09T21:54:47.164172Z",
+      "score": 73
+    },
+    {
+      "id": "henrico-cama-95092",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5895,11 +5979,11 @@
       "doc_number": "6733/2144",
       "parcel_id": "823-725-0292",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017664Z",
+      "scraped_at": "2026-12-09T21:54:47.171801Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-29231",
+      "id": "henrico-cama-29239",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5916,11 +6000,11 @@
       "doc_number": "6741/0350",
       "parcel_id": "824-716-3393",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.017332Z",
+      "scraped_at": "2026-12-09T21:54:47.171382Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-66864",
+      "id": "henrico-cama-66872",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5937,11 +6021,11 @@
       "doc_number": "6751/0818",
       "parcel_id": "818-716-1543",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.016920Z",
+      "scraped_at": "2026-12-09T21:54:47.170836Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-22988",
+      "id": "henrico-cama-22996",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5958,11 +6042,11 @@
       "doc_number": "6756/0350",
       "parcel_id": "805-723-5843",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.016754Z",
+      "scraped_at": "2026-12-09T21:54:47.170621Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-122940",
+      "id": "henrico-cama-122949",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -5979,11 +6063,11 @@
       "doc_number": "6759/2114",
       "parcel_id": "834-712-1682",
       "val_code": "Townhouse",
-      "scraped_at": "2026-12-08T19:12:55.016578Z",
+      "scraped_at": "2026-12-09T21:54:47.170389Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-40827",
+      "id": "henrico-cama-40835",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6000,11 +6084,11 @@
       "doc_number": "6762/0787",
       "parcel_id": "808-717-3532",
       "val_code": "Res - Imprv < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.016481Z",
+      "scraped_at": "2026-12-09T21:54:47.170254Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-11481",
+      "id": "henrico-cama-11489",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6021,11 +6105,11 @@
       "doc_number": "6764/0654",
       "parcel_id": "832-700-5439",
       "val_code": "Vacant 10 - 20 Acres",
-      "scraped_at": "2026-12-08T19:12:55.016384Z",
+      "scraped_at": "2026-12-09T21:54:47.170131Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-70276",
+      "id": "henrico-cama-70284",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6042,11 +6126,11 @@
       "doc_number": "6766/0423",
       "parcel_id": "828-722-0250",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.016292Z",
+      "scraped_at": "2026-12-09T21:54:47.170032Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-67942",
+      "id": "henrico-cama-67950",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6063,11 +6147,11 @@
       "doc_number": "6768/0793",
       "parcel_id": "806-711-0898",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.016231Z",
+      "scraped_at": "2026-12-09T21:54:47.169939Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-123018",
+      "id": "henrico-cama-123026",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6084,11 +6168,11 @@
       "doc_number": "6768/0958",
       "parcel_id": "834-712-2087",
       "val_code": "Townhouse",
-      "scraped_at": "2026-12-08T19:12:55.016201Z",
+      "scraped_at": "2026-12-09T21:54:47.169908Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-63012",
+      "id": "henrico-cama-63020",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6105,11 +6189,11 @@
       "doc_number": "6769/2174",
       "parcel_id": "762-744-3062",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.016142Z",
+      "scraped_at": "2026-12-09T21:54:47.169812Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-23892",
+      "id": "henrico-cama-23900",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6126,11 +6210,11 @@
       "doc_number": "6774/0878",
       "parcel_id": "801-729-1179",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.015892Z",
+      "scraped_at": "2026-12-09T21:54:47.169524Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-123021",
+      "id": "henrico-cama-123029",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6147,11 +6231,11 @@
       "doc_number": "6777/0359",
       "parcel_id": "834-712-2284",
       "val_code": "Townhouse",
-      "scraped_at": "2026-12-08T19:12:55.015757Z",
+      "scraped_at": "2026-12-09T21:54:47.169348Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-62248",
+      "id": "henrico-cama-62256",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6168,11 +6252,11 @@
       "doc_number": "6782/1633",
       "parcel_id": "817-725-2483",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.015469Z",
+      "scraped_at": "2026-12-09T21:54:47.168980Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-82982",
+      "id": "henrico-cama-82990",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6189,11 +6273,11 @@
       "doc_number": "6785/0241",
       "parcel_id": "823-725-0112",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.015379Z",
+      "scraped_at": "2026-12-09T21:54:47.168866Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-69652",
+      "id": "henrico-cama-69660",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6210,11 +6294,11 @@
       "doc_number": "6787/1725",
       "parcel_id": "824-724-8602",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.015180Z",
+      "scraped_at": "2026-12-09T21:54:47.168622Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-122946",
+      "id": "henrico-cama-122955",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6231,11 +6315,11 @@
       "doc_number": "6790/0282",
       "parcel_id": "834-712-2172",
       "val_code": "Townhouse",
-      "scraped_at": "2026-12-08T19:12:55.015055Z",
+      "scraped_at": "2026-12-09T21:54:47.168446Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-61112",
+      "id": "henrico-cama-61120",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6252,11 +6336,11 @@
       "doc_number": "6797/0544",
       "parcel_id": "816-698-0231",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014594Z",
+      "scraped_at": "2026-12-09T21:54:47.167893Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-89016",
+      "id": "henrico-cama-89024",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6273,11 +6357,11 @@
       "doc_number": "6797/0136",
       "parcel_id": "829-685-8122",
       "val_code": "Res - Imprv < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.014616Z",
+      "scraped_at": "2026-12-09T21:54:47.167918Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-65704",
+      "id": "henrico-cama-65712",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6294,11 +6378,11 @@
       "doc_number": "6798/0775",
       "parcel_id": "771-750-7818",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014535Z",
+      "scraped_at": "2026-12-09T21:54:47.167805Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-71549",
+      "id": "henrico-cama-71557",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6315,11 +6399,11 @@
       "doc_number": "6799/1863",
       "parcel_id": "751-740-2642",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014432Z",
+      "scraped_at": "2026-12-09T21:54:47.167688Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-46454",
+      "id": "henrico-cama-46462",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6336,11 +6420,11 @@
       "doc_number": "6802/2359",
       "parcel_id": "819-727-4561",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014260Z",
+      "scraped_at": "2026-12-09T21:54:47.167442Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-46585",
+      "id": "henrico-cama-46593",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6357,32 +6441,11 @@
       "doc_number": "6805/0595",
       "parcel_id": "786-752-1433",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.014122Z",
+      "scraped_at": "2026-12-09T21:54:47.167305Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-79331",
-      "source": "Henrico CAMA",
-      "jurisdiction": "Henrico County",
-      "doc_type": "Henrico Distressed Sale",
-      "recorded_date": "2026-08-07",
-      "address": "2901 BARRINGTON RD",
-      "city": "HENRICO",
-      "state": "VA",
-      "zip": "23222",
-      "grantor": "",
-      "grantee": "",
-      "assessed_value": 372200,
-      "sale_price": 275000,
-      "sale_ratio": 0.739,
-      "doc_number": "6809/1988",
-      "parcel_id": "800-732-3778",
-      "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013870Z",
-      "score": 69
-    },
-    {
-      "id": "henrico-cama-92423",
+      "id": "henrico-cama-92431",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6399,11 +6462,11 @@
       "doc_number": "6811/1201",
       "parcel_id": "803-735-3827",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013766Z",
+      "scraped_at": "2026-12-09T21:54:47.166863Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-100252",
+      "id": "henrico-cama-100260",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6420,11 +6483,11 @@
       "doc_number": "6815/1641",
       "parcel_id": "817-712-2272",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013517Z",
+      "scraped_at": "2026-12-09T21:54:47.166546Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-24834",
+      "id": "henrico-cama-24842",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6441,11 +6504,11 @@
       "doc_number": "6816/0670",
       "parcel_id": "782-758-0820",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013495Z",
+      "scraped_at": "2026-12-09T21:54:47.166512Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-37449",
+      "id": "henrico-cama-37457",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6462,11 +6525,11 @@
       "doc_number": "6816/1053",
       "parcel_id": "801-738-2515",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013463Z",
+      "scraped_at": "2026-12-09T21:54:47.166491Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-34789",
+      "id": "henrico-cama-34797",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6483,11 +6546,11 @@
       "doc_number": "6818/0327",
       "parcel_id": "824-722-6253",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013349Z",
+      "scraped_at": "2026-12-09T21:54:47.166316Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-63951",
+      "id": "henrico-cama-63959",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6504,11 +6567,11 @@
       "doc_number": "6819/1557",
       "parcel_id": "803-732-0565",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013249Z",
+      "scraped_at": "2026-12-09T21:54:47.166216Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-65294",
+      "id": "henrico-cama-65302",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6525,11 +6588,11 @@
       "doc_number": "6819/0907",
       "parcel_id": "734-770-9310",
       "val_code": "Res - Imprv < 5 Acres",
-      "scraped_at": "2026-12-08T19:12:55.013259Z",
+      "scraped_at": "2026-12-09T21:54:47.166232Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-22891",
+      "id": "henrico-cama-22899",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6546,11 +6609,11 @@
       "doc_number": "6820/0608",
       "parcel_id": "780-747-0919",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013207Z",
+      "scraped_at": "2026-12-09T21:54:47.166162Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-23924",
+      "id": "henrico-cama-23932",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6567,11 +6630,11 @@
       "doc_number": "6822/0212",
       "parcel_id": "818-711-0296",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.013093Z",
+      "scraped_at": "2026-12-09T21:54:47.166003Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-61518",
+      "id": "henrico-cama-61526",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6588,11 +6651,11 @@
       "doc_number": "6823/0959",
       "parcel_id": "730-753-8941",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012984Z",
+      "scraped_at": "2026-12-09T21:54:47.165884Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-3933",
+      "id": "henrico-cama-4000",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6609,11 +6672,11 @@
       "doc_number": "6824/0745",
       "parcel_id": "747-746-3559",
       "val_code": "Condominium",
-      "scraped_at": "2026-12-08T19:12:55.012928Z",
+      "scraped_at": "2026-12-09T21:54:47.165807Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-28598",
+      "id": "henrico-cama-28606",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6630,11 +6693,11 @@
       "doc_number": "6825/0382",
       "parcel_id": "734-748-5576",
       "val_code": "Townhouse",
-      "scraped_at": "2026-12-08T19:12:55.012869Z",
+      "scraped_at": "2026-12-09T21:54:47.165736Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-112662",
+      "id": "henrico-cama-112670",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6651,11 +6714,11 @@
       "doc_number": "6826/1252",
       "parcel_id": "806-703-6694",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012791Z",
+      "scraped_at": "2026-12-09T21:54:47.165604Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-93469",
+      "id": "henrico-cama-93477",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6672,11 +6735,11 @@
       "doc_number": "6828/2429",
       "parcel_id": "771-760-0651",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012613Z",
+      "scraped_at": "2026-12-09T21:54:47.165406Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-99375",
+      "id": "henrico-cama-99383",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6693,11 +6756,11 @@
       "doc_number": "6833/1674",
       "parcel_id": "757-750-9041",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012352Z",
+      "scraped_at": "2026-12-09T21:54:47.164995Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-22411",
+      "id": "henrico-cama-22419",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6714,11 +6777,11 @@
       "doc_number": "6835/0916",
       "parcel_id": "780-747-7531",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012249Z",
+      "scraped_at": "2026-12-09T21:54:47.164876Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-41227",
+      "id": "henrico-cama-41235",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6735,11 +6798,11 @@
       "doc_number": "6835/1900",
       "parcel_id": "805-712-5837",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012196Z",
+      "scraped_at": "2026-12-09T21:54:47.164810Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-75101",
+      "id": "henrico-cama-75109",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6756,11 +6819,11 @@
       "doc_number": "6835/2460",
       "parcel_id": "772-741-5988",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.012221Z",
+      "scraped_at": "2026-12-09T21:54:47.164835Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-122952",
+      "id": "henrico-cama-122961",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6777,11 +6840,11 @@
       "doc_number": "6837/2070",
       "parcel_id": "834-712-3181",
       "val_code": "Townhouse",
-      "scraped_at": "2026-12-08T19:12:55.012121Z",
+      "scraped_at": "2026-12-09T21:54:47.164690Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-2779",
+      "id": "henrico-cama-2762",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6798,11 +6861,11 @@
       "doc_number": "6838/0080",
       "parcel_id": "781-756-5960",
       "val_code": "Condominium",
-      "scraped_at": "2026-12-08T19:12:55.012064Z",
+      "scraped_at": "2026-12-09T21:54:47.164639Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-40310",
+      "id": "henrico-cama-40318",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6819,11 +6882,11 @@
       "doc_number": "6839/0009",
       "parcel_id": "798-736-1956",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.011997Z",
+      "scraped_at": "2026-12-09T21:54:47.164561Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-33073",
+      "id": "henrico-cama-33081",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6840,11 +6903,11 @@
       "doc_number": "6841/0185",
       "parcel_id": "763-743-7644",
       "val_code": "Res - Subd (1 Fam)",
-      "scraped_at": "2026-12-08T19:12:55.011850Z",
+      "scraped_at": "2026-12-09T21:54:47.164343Z",
       "score": 69
     },
     {
-      "id": "henrico-cama-123880",
+      "id": "henrico-cama-123888",
       "source": "Henrico CAMA",
       "jurisdiction": "Henrico County",
       "doc_type": "Henrico Distressed Sale",
@@ -6861,7 +6924,7 @@
       "doc_number": "6751/1520",
       "parcel_id": "827-723-9441",
       "val_code": "Vacant Multi Fam R5-R6",
-      "scraped_at": "2026-12-08T19:12:55.016905Z",
+      "scraped_at": "2026-12-09T21:54:47.170827Z",
       "score": 65
     },
     {
@@ -6882,7 +6945,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090423022",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119742Z",
+      "scraped_at": "2026-12-09T21:54:35.358451Z",
       "score": 62
     },
     {
@@ -6903,7 +6966,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070222016",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119722Z",
+      "scraped_at": "2026-12-09T21:54:35.358428Z",
       "score": 62
     },
     {
@@ -6924,7 +6987,7 @@
       "doc_number": "BS",
       "parcel_id": "E0000552021",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119709Z",
+      "scraped_at": "2026-12-09T21:54:35.358412Z",
       "score": 62
     },
     {
@@ -6945,7 +7008,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080593030",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119701Z",
+      "scraped_at": "2026-12-09T21:54:35.358401Z",
       "score": 62
     },
     {
@@ -6966,7 +7029,7 @@
       "doc_number": "BS",
       "parcel_id": "E0000800017B",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119697Z",
+      "scraped_at": "2026-12-09T21:54:35.358395Z",
       "score": 62
     },
     {
@@ -6987,7 +7050,7 @@
       "doc_number": "WD",
       "parcel_id": "C0090622036",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119675Z",
+      "scraped_at": "2026-12-09T21:54:35.358356Z",
       "score": 62
     },
     {
@@ -7008,7 +7071,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070141018",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119646Z",
+      "scraped_at": "2026-12-09T21:54:35.358318Z",
       "score": 62
     },
     {
@@ -7029,7 +7092,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060336004",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119632Z",
+      "scraped_at": "2026-12-09T21:54:35.358299Z",
       "score": 62
     },
     {
@@ -7050,7 +7113,7 @@
       "doc_number": "BS",
       "parcel_id": "S0002281013",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119619Z",
+      "scraped_at": "2026-12-09T21:54:35.358282Z",
       "score": 62
     },
     {
@@ -7071,7 +7134,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080375004",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119591Z",
+      "scraped_at": "2026-12-09T21:54:35.358242Z",
       "score": 62
     },
     {
@@ -7092,7 +7155,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090423020",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119572Z",
+      "scraped_at": "2026-12-09T21:54:35.358221Z",
       "score": 62
     },
     {
@@ -7113,7 +7176,7 @@
       "doc_number": "WD",
       "parcel_id": "C0080252024",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119568Z",
+      "scraped_at": "2026-12-09T21:54:35.358215Z",
       "score": 62
     },
     {
@@ -7134,7 +7197,7 @@
       "doc_number": "BS",
       "parcel_id": "C0081101017",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119552Z",
+      "scraped_at": "2026-12-09T21:54:35.358194Z",
       "score": 62
     },
     {
@@ -7155,7 +7218,7 @@
       "doc_number": "BS",
       "parcel_id": "E0000552017",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119556Z",
+      "scraped_at": "2026-12-09T21:54:35.358199Z",
       "score": 62
     },
     {
@@ -7176,7 +7239,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070400050",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119548Z",
+      "scraped_at": "2026-12-09T21:54:35.358189Z",
       "score": 62
     },
     {
@@ -7197,7 +7260,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090588018",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119521Z",
+      "scraped_at": "2026-12-09T21:54:35.358154Z",
       "score": 62
     },
     {
@@ -7218,7 +7281,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000490004",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119513Z",
+      "scraped_at": "2026-12-09T21:54:35.358144Z",
       "score": 62
     },
     {
@@ -7239,7 +7302,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060659044",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119505Z",
+      "scraped_at": "2026-12-09T21:54:35.358133Z",
       "score": 62
     },
     {
@@ -7260,7 +7323,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070382020",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119497Z",
+      "scraped_at": "2026-12-09T21:54:35.358122Z",
       "score": 62
     },
     {
@@ -7281,7 +7344,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080986025",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119406Z",
+      "scraped_at": "2026-12-09T21:54:35.358004Z",
       "score": 62
     },
     {
@@ -7302,7 +7365,7 @@
       "doc_number": "BS",
       "parcel_id": "S0002601007",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119411Z",
+      "scraped_at": "2026-12-09T21:54:35.358009Z",
       "score": 62
     },
     {
@@ -7323,7 +7386,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080708030",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119372Z",
+      "scraped_at": "2026-12-09T21:54:35.357962Z",
       "score": 62
     },
     {
@@ -7344,7 +7407,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090526012",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119368Z",
+      "scraped_at": "2026-12-09T21:54:35.357956Z",
       "score": 62
     },
     {
@@ -7365,7 +7428,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060571018",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119334Z",
+      "scraped_at": "2026-12-09T21:54:35.357914Z",
       "score": 62
     },
     {
@@ -7386,7 +7449,7 @@
       "doc_number": "WD",
       "parcel_id": "C0090713014",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119330Z",
+      "scraped_at": "2026-12-09T21:54:35.357908Z",
       "score": 62
     },
     {
@@ -7407,7 +7470,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090646002",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119314Z",
+      "scraped_at": "2026-12-09T21:54:35.357885Z",
       "score": 62
     },
     {
@@ -7428,7 +7491,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070409008",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119318Z",
+      "scraped_at": "2026-12-09T21:54:35.357891Z",
       "score": 62
     },
     {
@@ -7449,7 +7512,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090950038",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119289Z",
+      "scraped_at": "2026-12-09T21:54:35.357853Z",
       "score": 62
     },
     {
@@ -7470,7 +7533,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090606014",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119264Z",
+      "scraped_at": "2026-12-09T21:54:35.357819Z",
       "score": 62
     },
     {
@@ -7491,7 +7554,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090606014",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119213Z",
+      "scraped_at": "2026-12-09T21:54:35.357751Z",
       "score": 62
     },
     {
@@ -7512,7 +7575,7 @@
       "doc_number": "WD",
       "parcel_id": "C0090423030",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119691Z",
+      "scraped_at": "2026-12-09T21:54:35.358384Z",
       "score": 58
     },
     {
@@ -7533,7 +7596,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070256010",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119671Z",
+      "scraped_at": "2026-12-09T21:54:35.358351Z",
       "score": 58
     },
     {
@@ -7554,7 +7617,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060092008",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119659Z",
+      "scraped_at": "2026-12-09T21:54:35.358334Z",
       "score": 58
     },
     {
@@ -7575,7 +7638,7 @@
       "doc_number": "WD",
       "parcel_id": "C0070348018",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119624Z",
+      "scraped_at": "2026-12-09T21:54:35.358288Z",
       "score": 58
     },
     {
@@ -7596,7 +7659,7 @@
       "doc_number": "BS",
       "parcel_id": "S0002281012",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119584Z",
+      "scraped_at": "2026-12-09T21:54:35.358236Z",
       "score": 58
     },
     {
@@ -7617,7 +7680,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080424146",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119544Z",
+      "scraped_at": "2026-12-09T21:54:35.358183Z",
       "score": 58
     },
     {
@@ -7638,7 +7701,7 @@
       "doc_number": "BS",
       "parcel_id": "S0080820030",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119533Z",
+      "scraped_at": "2026-12-09T21:54:35.358170Z",
       "score": 58
     },
     {
@@ -7659,7 +7722,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000645006",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119529Z",
+      "scraped_at": "2026-12-09T21:54:35.358165Z",
       "score": 58
     },
     {
@@ -7680,7 +7743,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080510018",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119478Z",
+      "scraped_at": "2026-12-09T21:54:35.358097Z",
       "score": 58
     },
     {
@@ -7701,7 +7764,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090595010",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119471Z",
+      "scraped_at": "2026-12-09T21:54:35.358089Z",
       "score": 58
     },
     {
@@ -7722,7 +7785,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060505038",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119459Z",
+      "scraped_at": "2026-12-09T21:54:35.358072Z",
       "score": 58
     },
     {
@@ -7743,7 +7806,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070469009",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119428Z",
+      "scraped_at": "2026-12-09T21:54:35.358031Z",
       "score": 58
     },
     {
@@ -7764,7 +7827,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080393022",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119419Z",
+      "scraped_at": "2026-12-09T21:54:35.358020Z",
       "score": 58
     },
     {
@@ -7785,7 +7848,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070436008",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119392Z",
+      "scraped_at": "2026-12-09T21:54:35.357989Z",
       "score": 58
     },
     {
@@ -7806,7 +7869,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070128003",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119356Z",
+      "scraped_at": "2026-12-09T21:54:35.357941Z",
       "score": 58
     },
     {
@@ -7827,7 +7890,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090148048",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119343Z",
+      "scraped_at": "2026-12-09T21:54:35.357925Z",
       "score": 58
     },
     {
@@ -7848,7 +7911,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060531006",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119322Z",
+      "scraped_at": "2026-12-09T21:54:35.357897Z",
       "score": 58
     },
     {
@@ -7869,7 +7932,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080337002",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119297Z",
+      "scraped_at": "2026-12-09T21:54:35.357864Z",
       "score": 58
     },
     {
@@ -7890,7 +7953,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000338017",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119293Z",
+      "scraped_at": "2026-12-09T21:54:35.357858Z",
       "score": 58
     },
     {
@@ -7911,7 +7974,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080875002",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119269Z",
+      "scraped_at": "2026-12-09T21:54:35.357825Z",
       "score": 58
     },
     {
@@ -7932,7 +7995,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070409010",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119750Z",
+      "scraped_at": "2026-12-09T21:54:35.358465Z",
       "score": 54
     },
     {
@@ -7953,7 +8016,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000400009",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119730Z",
+      "scraped_at": "2026-12-09T21:54:35.358438Z",
       "score": 54
     },
     {
@@ -7974,7 +8037,7 @@
       "doc_number": "WD",
       "parcel_id": "E0000552021B",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119714Z",
+      "scraped_at": "2026-12-09T21:54:35.358417Z",
       "score": 54
     },
     {
@@ -7995,7 +8058,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080339020",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119683Z",
+      "scraped_at": "2026-12-09T21:54:35.358366Z",
       "score": 54
     },
     {
@@ -8016,7 +8079,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060472020",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119679Z",
+      "scraped_at": "2026-12-09T21:54:35.358361Z",
       "score": 54
     },
     {
@@ -8037,7 +8100,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070140040",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119663Z",
+      "scraped_at": "2026-12-09T21:54:35.358340Z",
       "score": 54
     },
     {
@@ -8058,7 +8121,7 @@
       "doc_number": "WD",
       "parcel_id": "E0000552017B",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119655Z",
+      "scraped_at": "2026-12-09T21:54:35.358329Z",
       "score": 54
     },
     {
@@ -8079,7 +8142,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090897006",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119650Z",
+      "scraped_at": "2026-12-09T21:54:35.358323Z",
       "score": 54
     },
     {
@@ -8100,7 +8163,7 @@
       "doc_number": "WD",
       "parcel_id": "N0001821026",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119484Z",
+      "scraped_at": "2026-12-09T21:54:35.358103Z",
       "score": 54
     },
     {
@@ -8121,7 +8184,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090199048",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119454Z",
+      "scraped_at": "2026-12-09T21:54:35.358066Z",
       "score": 54
     },
     {
@@ -8142,7 +8205,7 @@
       "doc_number": "WD",
       "parcel_id": "W0000700015",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119398Z",
+      "scraped_at": "2026-12-09T21:54:35.357994Z",
       "score": 54
     },
     {
@@ -8163,7 +8226,7 @@
       "doc_number": "WD",
       "parcel_id": "C0060763006",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119384Z",
+      "scraped_at": "2026-12-09T21:54:35.357978Z",
       "score": 54
     },
     {
@@ -8184,7 +8247,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090743008",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119360Z",
+      "scraped_at": "2026-12-09T21:54:35.357946Z",
       "score": 54
     },
     {
@@ -8205,7 +8268,7 @@
       "doc_number": "WD",
       "parcel_id": "S0000236031",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119347Z",
+      "scraped_at": "2026-12-09T21:54:35.357930Z",
       "score": 54
     },
     {
@@ -8226,7 +8289,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090350048",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119301Z",
+      "scraped_at": "2026-12-09T21:54:35.357869Z",
       "score": 54
     },
     {
@@ -8247,7 +8310,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090715018",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119281Z",
+      "scraped_at": "2026-12-09T21:54:35.357842Z",
       "score": 54
     },
     {
@@ -8268,7 +8331,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070166040",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119273Z",
+      "scraped_at": "2026-12-09T21:54:35.357831Z",
       "score": 54
     },
     {
@@ -8289,7 +8352,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060263004",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119260Z",
+      "scraped_at": "2026-12-09T21:54:35.357814Z",
       "score": 54
     },
     {
@@ -8310,7 +8373,7 @@
       "doc_number": "BS",
       "parcel_id": "N0001786009",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119255Z",
+      "scraped_at": "2026-12-09T21:54:35.357807Z",
       "score": 54
     },
     {
@@ -8331,7 +8394,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070255002",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119243Z",
+      "scraped_at": "2026-12-09T21:54:35.357790Z",
       "score": 54
     },
     {
@@ -8352,7 +8415,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090844044",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119230Z",
+      "scraped_at": "2026-12-09T21:54:35.357774Z",
       "score": 54
     },
     {
@@ -8373,7 +8436,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060488020",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119208Z",
+      "scraped_at": "2026-12-09T21:54:35.357745Z",
       "score": 54
     },
     {
@@ -8394,7 +8457,7 @@
       "doc_number": "BS",
       "parcel_id": "C0081053064",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119746Z",
+      "scraped_at": "2026-12-09T21:54:35.358459Z",
       "score": 50
     },
     {
@@ -8415,7 +8478,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070406071",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119734Z",
+      "scraped_at": "2026-12-09T21:54:35.358443Z",
       "score": 50
     },
     {
@@ -8436,7 +8499,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000387030",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119726Z",
+      "scraped_at": "2026-12-09T21:54:35.358433Z",
       "score": 50
     },
     {
@@ -8457,7 +8520,7 @@
       "doc_number": "BS",
       "parcel_id": "S0080885030",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119718Z",
+      "scraped_at": "2026-12-09T21:54:35.358422Z",
       "score": 50
     },
     {
@@ -8478,7 +8541,7 @@
       "doc_number": "BS",
       "parcel_id": "C0081053071",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119705Z",
+      "scraped_at": "2026-12-09T21:54:35.358406Z",
       "score": 50
     },
     {
@@ -8499,7 +8562,7 @@
       "doc_number": "BS",
       "parcel_id": "S0001223004B",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119667Z",
+      "scraped_at": "2026-12-09T21:54:35.358345Z",
       "score": 50
     },
     {
@@ -8520,7 +8583,7 @@
       "doc_number": "BS",
       "parcel_id": "E0000879033",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119636Z",
+      "scraped_at": "2026-12-09T21:54:35.358304Z",
       "score": 50
     },
     {
@@ -8541,7 +8604,7 @@
       "doc_number": "BS",
       "parcel_id": "E0000879022",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119642Z",
+      "scraped_at": "2026-12-09T21:54:35.358309Z",
       "score": 50
     },
     {
@@ -8562,7 +8625,7 @@
       "doc_number": "BS",
       "parcel_id": "S0071178006",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119628Z",
+      "scraped_at": "2026-12-09T21:54:35.358293Z",
       "score": 50
     },
     {
@@ -8583,7 +8646,7 @@
       "doc_number": "BS",
       "parcel_id": "E0120286027",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119595Z",
+      "scraped_at": "2026-12-09T21:54:35.358250Z",
       "score": 50
     },
     {
@@ -8604,7 +8667,7 @@
       "doc_number": "BS",
       "parcel_id": "S0002281011",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119600Z",
+      "scraped_at": "2026-12-09T21:54:35.358256Z",
       "score": 50
     },
     {
@@ -8625,7 +8688,7 @@
       "doc_number": "BS",
       "parcel_id": "E0120313006",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119604Z",
+      "scraped_at": "2026-12-09T21:54:35.358261Z",
       "score": 50
     },
     {
@@ -8646,7 +8709,7 @@
       "doc_number": "BS",
       "parcel_id": "E0120286031",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119608Z",
+      "scraped_at": "2026-12-09T21:54:35.358267Z",
       "score": 50
     },
     {
@@ -8667,7 +8730,7 @@
       "doc_number": "BS",
       "parcel_id": "E0120286025",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119612Z",
+      "scraped_at": "2026-12-09T21:54:35.358272Z",
       "score": 50
     },
     {
@@ -8688,7 +8751,7 @@
       "doc_number": "BS",
       "parcel_id": "E0120286024",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119616Z",
+      "scraped_at": "2026-12-09T21:54:35.358277Z",
       "score": 50
     },
     {
@@ -8709,7 +8772,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060403022",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119580Z",
+      "scraped_at": "2026-12-09T21:54:35.358231Z",
       "score": 50
     },
     {
@@ -8730,7 +8793,7 @@
       "doc_number": "BS",
       "parcel_id": "C0070165028",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119576Z",
+      "scraped_at": "2026-12-09T21:54:35.358226Z",
       "score": 50
     },
     {
@@ -8751,7 +8814,7 @@
       "doc_number": "BS",
       "parcel_id": "S0080451009",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119560Z",
+      "scraped_at": "2026-12-09T21:54:35.358204Z",
       "score": 50
     },
     {
@@ -8772,7 +8835,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000992010",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119564Z",
+      "scraped_at": "2026-12-09T21:54:35.358210Z",
       "score": 50
     },
     {
@@ -8793,7 +8856,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060726034",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119540Z",
+      "scraped_at": "2026-12-09T21:54:35.358175Z",
       "score": 50
     },
     {
@@ -8814,7 +8877,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000153009",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119525Z",
+      "scraped_at": "2026-12-09T21:54:35.358160Z",
       "score": 50
     },
     {
@@ -8835,7 +8898,7 @@
       "doc_number": "BS",
       "parcel_id": "E0000615025",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119517Z",
+      "scraped_at": "2026-12-09T21:54:35.358149Z",
       "score": 50
     },
     {
@@ -8856,7 +8919,7 @@
       "doc_number": "WD",
       "parcel_id": "C0060351018",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119509Z",
+      "scraped_at": "2026-12-09T21:54:35.358139Z",
       "score": 50
     },
     {
@@ -8877,7 +8940,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000120008",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119501Z",
+      "scraped_at": "2026-12-09T21:54:35.358128Z",
       "score": 50
     },
     {
@@ -8898,7 +8961,7 @@
       "doc_number": "BS",
       "parcel_id": "S0002452011",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119493Z",
+      "scraped_at": "2026-12-09T21:54:35.358116Z",
       "score": 50
     },
     {
@@ -8919,7 +8982,7 @@
       "doc_number": "BS",
       "parcel_id": "S0053315011",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119488Z",
+      "scraped_at": "2026-12-09T21:54:35.358111Z",
       "score": 50
     },
     {
@@ -8940,7 +9003,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080309083",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119463Z",
+      "scraped_at": "2026-12-09T21:54:35.358078Z",
       "score": 50
     },
     {
@@ -8961,7 +9024,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080176008",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119467Z",
+      "scraped_at": "2026-12-09T21:54:35.358084Z",
       "score": 50
     },
     {
@@ -8982,7 +9045,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050553042",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119451Z",
+      "scraped_at": "2026-12-09T21:54:35.358061Z",
       "score": 50
     },
     {
@@ -9003,7 +9066,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060508018",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119447Z",
+      "scraped_at": "2026-12-09T21:54:35.358056Z",
       "score": 50
     },
     {
@@ -9024,7 +9087,7 @@
       "doc_number": "BS",
       "parcel_id": "S0001711014",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119443Z",
+      "scraped_at": "2026-12-09T21:54:35.358050Z",
       "score": 50
     },
     {
@@ -9045,7 +9108,7 @@
       "doc_number": "BS",
       "parcel_id": "C0081053068",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119435Z",
+      "scraped_at": "2026-12-09T21:54:35.358040Z",
       "score": 50
     },
     {
@@ -9066,7 +9129,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000632001",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119439Z",
+      "scraped_at": "2026-12-09T21:54:35.358045Z",
       "score": 50
     },
     {
@@ -9087,7 +9150,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000181013",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119424Z",
+      "scraped_at": "2026-12-09T21:54:35.358025Z",
       "score": 50
     },
     {
@@ -9108,7 +9171,7 @@
       "doc_number": "BS",
       "parcel_id": "S0071634019",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119414Z",
+      "scraped_at": "2026-12-09T21:54:35.358015Z",
       "score": 50
     },
     {
@@ -9129,7 +9192,7 @@
       "doc_number": "BS",
       "parcel_id": "S0000703004",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119402Z",
+      "scraped_at": "2026-12-09T21:54:35.357999Z",
       "score": 50
     },
     {
@@ -9150,7 +9213,7 @@
       "doc_number": "BS",
       "parcel_id": "S0080745025",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119388Z",
+      "scraped_at": "2026-12-09T21:54:35.357983Z",
       "score": 50
     },
     {
@@ -9171,7 +9234,7 @@
       "doc_number": "WD",
       "parcel_id": "C0060727044",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119380Z",
+      "scraped_at": "2026-12-09T21:54:35.357973Z",
       "score": 50
     },
     {
@@ -9192,7 +9255,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080454006",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119376Z",
+      "scraped_at": "2026-12-09T21:54:35.357968Z",
       "score": 50
     },
     {
@@ -9213,7 +9276,7 @@
       "doc_number": "BS",
       "parcel_id": "C0060505038",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119364Z",
+      "scraped_at": "2026-12-09T21:54:35.357951Z",
       "score": 50
     },
     {
@@ -9234,7 +9297,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080694011",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119352Z",
+      "scraped_at": "2026-12-09T21:54:35.357936Z",
       "score": 50
     },
     {
@@ -9255,7 +9318,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080986005",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119338Z",
+      "scraped_at": "2026-12-09T21:54:35.357919Z",
       "score": 50
     },
     {
@@ -9276,7 +9339,7 @@
       "doc_number": "WD",
       "parcel_id": "S0080745019",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119326Z",
+      "scraped_at": "2026-12-09T21:54:35.357902Z",
       "score": 50
     },
     {
@@ -9297,7 +9360,7 @@
       "doc_number": "BS",
       "parcel_id": "S0071282007",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119305Z",
+      "scraped_at": "2026-12-09T21:54:35.357875Z",
       "score": 50
     },
     {
@@ -9318,7 +9381,7 @@
       "doc_number": "WD",
       "parcel_id": "E0000948003",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119310Z",
+      "scraped_at": "2026-12-09T21:54:35.357880Z",
       "score": 50
     },
     {
@@ -9339,7 +9402,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050685052",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119285Z",
+      "scraped_at": "2026-12-09T21:54:35.357848Z",
       "score": 50
     },
     {
@@ -9360,7 +9423,7 @@
       "doc_number": "WD",
       "parcel_id": "S0002280009",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119277Z",
+      "scraped_at": "2026-12-09T21:54:35.357837Z",
       "score": 50
     },
     {
@@ -9381,7 +9444,7 @@
       "doc_number": "BS",
       "parcel_id": "N0001040001",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119247Z",
+      "scraped_at": "2026-12-09T21:54:35.357796Z",
       "score": 50
     },
     {
@@ -9402,7 +9465,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080670006",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119251Z",
+      "scraped_at": "2026-12-09T21:54:35.357802Z",
       "score": 50
     },
     {
@@ -9423,7 +9486,7 @@
       "doc_number": "BS",
       "parcel_id": "W0000510022B",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119239Z",
+      "scraped_at": "2026-12-09T21:54:35.357785Z",
       "score": 50
     },
     {
@@ -9444,7 +9507,7 @@
       "doc_number": "BS",
       "parcel_id": "C0050227004",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119235Z",
+      "scraped_at": "2026-12-09T21:54:35.357779Z",
       "score": 50
     },
     {
@@ -9465,7 +9528,7 @@
       "doc_number": "BS",
       "parcel_id": "E0000258020",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119226Z",
+      "scraped_at": "2026-12-09T21:54:35.357768Z",
       "score": 50
     },
     {
@@ -9486,7 +9549,7 @@
       "doc_number": "BS",
       "parcel_id": "C0080833006",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119222Z",
+      "scraped_at": "2026-12-09T21:54:35.357763Z",
       "score": 50
     },
     {
@@ -9507,7 +9570,7 @@
       "doc_number": "BS",
       "parcel_id": "N0000352001",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119218Z",
+      "scraped_at": "2026-12-09T21:54:35.357757Z",
       "score": 50
     },
     {
@@ -9528,7 +9591,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090175010",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119189Z",
+      "scraped_at": "2026-12-09T21:54:35.357722Z",
       "score": 50
     },
     {
@@ -9549,7 +9612,7 @@
       "doc_number": "BS",
       "parcel_id": "C0090175012",
       "val_code": "Special Financing/Terms, etc.",
-      "scraped_at": "2026-12-08T19:12:27.119202Z",
+      "scraped_at": "2026-12-09T21:54:35.357737Z",
       "score": 50
     }
   ]
